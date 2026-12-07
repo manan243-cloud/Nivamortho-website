@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script id="nivam-hash-scroll">(function(){var h=location.hash;if(!h||h.length<2)return;var id=decodeURIComponent(h.slice(1)),n=0;function go(e){var hd=document.querySelector('header'),off=0;if(hd){var p=getComputedStyle(hd).position;if(p==='sticky'||p==='fixed')off=hd.offsetHeight}window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-off)}var t=setInterval(function(){var e=document.getElementById(id);if(e){clearInterval(t);setTimeout(function(){go(e)},100);setTimeout(function(){go(e)},700)}else if(++n>120)clearInterval(t)},50)})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Terms of Use | Nivam Health LLP</title>
+<meta name="description" content="The terms for using the Nivam Ortho website, operated by Nivam Health LLP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  img { max-width: 100%; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#EFECE2"></rect><text x="50" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="44" fill="#3A6795">N</text></svg></template>
+</helmet>
+
+<div style="font-family:'DM Sans',sans-serif;color:#52443B;background:#EFECE2">
+
+  <header style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(20px,4vw,56px);background:#EFECE2;position:sticky;top:0;z-index:20">
+    <a href="index.html"><img src="assets/nivam-logo-blue.png" alt="Nivam Ortho" width="866" height="278" style="height:clamp(34px,7vw,48px);width:auto;display:block"></a>
+    <div style="display:flex;align-items:center;gap:20px">
+      <span style="display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline"><a href="tel:+918779234975" style="font-size:14.5px;color:#6E6055">+91 87792 34975</a><span aria-hidden="true" style="font-size:14.5px;color:#6E6055">/</span><a href="tel:+918356070951" style="font-size:14.5px;color:#6E6055">+91 83560 70951</a></span>
+      <a href="index.html" style="background:#52443B;color:#EFECE2;padding:12px 22px;border-radius:100px;font-size:14.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center">Back to the site</a>
+    </div>
+  </header>
+
+  <section style="max-width:1560px;margin:0 auto;padding:clamp(36px,5vw,64px) clamp(20px,4vw,56px) 0">
+    <div style="display:flex;gap:10px;align-items:center;font-size:13.5px;color:#6E6055;margin-bottom:40px">
+      <a href="index.html" style="color:#6E6055">Home</a><span>/</span><span style="color:#52443B">Terms of use</span>
+    </div>
+    <div style="max-width:46em;padding-bottom:clamp(40px,5vw,64px)">
+      <p style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:#6E6055;margin:0 0 30px">Terms of use</p>
+      <h1 style="font-family:'Marcellus',serif;font-size:clamp(30px,4.6vw,52px);line-height:1.1;margin:0 0 26px;color:#3E332C;text-wrap:pretty">The terms for using this website</h1>
+      <p style="font-size:clamp(17px,1.6vw,19px);line-height:1.62;margin:0 0 20px;color:#5E5044;text-wrap:pretty">These terms apply to anyone who visits nivamortho.com or sends us an enquiry through it. By using the site, you agree to them. They do not cover your treatment, which is agreed separately with you in clinic.</p>
+      <p style="font-size:15px;line-height:1.6;margin:0;color:#6E6055">Version 1.0 · Last updated 25 September 2026</p>
+    </div>
+  </section>
+
+  <div style="max-width:1560px;margin:0 auto;padding:0 clamp(20px,4vw,56px) clamp(56px,8vw,104px);display:flex;flex-wrap:wrap;gap:clamp(38px,5vw,72px);align-items:flex-start">
+
+    <nav aria-label="On this page" style="flex:1 1 240px;background:#FBFAF6;border-radius:6px;padding:clamp(24px,2.4vw,32px);position:{{ navPos }};top:88px">
+      <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:16px">On this page</div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:15.5px">
+        <sc-for list="{{ sections }}" as="t" hint-placeholder-count="10">
+          <a href="{{ t.href }}" style="color:#5E5044;line-height:1.4">{{ t.title }}</a>
+        </sc-for>
+        <a href="#contact" style="color:#5E5044;line-height:1.4">Contact us</a>
+      </div>
+    </nav>
+
+    <div style="flex:3 1 min(100%,560px);min-width:0">
+      <div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:6px;padding:clamp(24px,2.6vw,32px);margin:0 0 clamp(36px,4vw,52px);max-width:46em;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline">
+        <span style="color:#B03A18;font-size:15px">—</span>
+        <p style="font-size:16.5px;line-height:1.6;margin:0;color:#3E332C">In a medical emergency, do not use the forms on this site. Call <span style="display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline"><a href="tel:+918779234975" style="color:#3A6795">+91 87792 34975</a><span aria-hidden="true" style="color:#3A6795">/</span><a href="tel:+918356070951" style="color:#3A6795">+91 83560 70951</a></span> or go to your nearest emergency department.</p>
+      </div>
+
+      <sc-for list="{{ sections }}" as="s" hint-placeholder-count="10">
+        <section id="{{ s.id }}" style="padding:0 0 clamp(36px,4vw,52px);max-width:46em">
+          <h2 style="font-family:'Marcellus',serif;font-size:clamp(24px,3vw,34px);line-height:1.16;margin:0 0 18px;color:#3E332C">{{ s.title }}</h2>
+          <sc-for list="{{ s.paras }}" as="p" hint-placeholder-count="2">
+            <p style="font-size:16.5px;line-height:1.68;margin:0 0 16px;color:#5E5044">{{ p }}</p>
+          </sc-for>
+        </section>
+      </sc-for>
+
+      <section id="contact" style="background:#FBFAF6;border-radius:6px;padding:clamp(28px,3vw,44px);max-width:46em">
+        <h2 style="font-family:'Marcellus',serif;font-size:clamp(24px,3vw,34px);line-height:1.16;margin:0 0 18px;color:#3E332C">Contact us</h2>
+        <p style="font-size:16.5px;line-height:1.68;margin:0 0 24px;color:#5E5044">Questions about these terms can be sent to us at the details below. For anything about your personal data, see our <a href="privacy.html" style="color:#3A6795">privacy notice</a>.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 40px">
+          <sc-for list="{{ contacts }}" as="c" hint-placeholder-count="3">
+            <div>
+              <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:8px">{{ c.label }}</div>
+              <p style="font-size:16.5px;line-height:1.55;margin:0;color:#3E332C">{{ c.value }}</p>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer style="background:#EFECE2;padding:clamp(48px,7vw,72px) clamp(20px,4vw,56px) 44px;border-top:1px solid #DCD6C6">
+    <div style="max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:48px;padding-bottom:44px">
+      <div>
+        <img src="assets/nivam-logo-ink.png" alt="Nivam Ortho" width="866" height="278" style="height:38px;width:auto;display:block;margin-bottom:20px">
+        <p style="font-size:15px;line-height:1.6;margin:0;max-width:24em;color:#5E5044">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Treatments</div>
+        <a href="knee-replacement.html">Knee arthritis</a>
+        <a href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a href="hip-replacement.html">Hip arthritis</a>
+        <a href="back-pain.html">Back pain</a>
+        <a href="sports-injuries.html">Sports injuries</a>
+        <a href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Nivam</div>
+        <a href="index.html#care">Our values</a>
+        <a href="our-team.html">Our team</a>
+        <a href="index.html#centres">Our centres</a>
+        <a href="international.html">International patients</a>
+        <a href="research.html">Our research</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Legal</div>
+        <a href="privacy.html">Privacy notice</a>
+        <a href="#">Terms of use</a>
+      </div>
+    </div>
+    <div style="max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13.5px;color:#6E6055;border-top:1px solid #DCD6C6;padding-top:24px">
+      <span>© 2026 Nivam Health LLP</span>
+      <span><a href="privacy.html" style="color:#6E6055">Privacy notice</a> · <a href="#" style="color:#6E6055">Terms</a></span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { wide: true };
+
+  componentDidMount() {
+    this.sync = () => {
+      const wide = window.innerWidth >= 940;
+      this.setState(st => (st.wide === wide ? null : { wide }));
+    };
+    this.sync();
+    window.addEventListener('resize', this.sync);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this.sync);
+  }
+
+  renderVals() {
+    const raw = [
+      { id: "who", title: "Who runs this site", paras: [
+        "This website is operated by Nivam Health LLP, a limited liability partnership registered in India (LLPIN ACP-1965), with its registered office at 2, Plot 122/128, 2 India House, Kemps Corner, Gowalia Tank, Gamdevi Police Station, Mumbai 400026. Nivam Ortho is the name under which we run our orthopaedic centres at Santacruz and Chembur, Mumbai.",
+        "In these terms, \u201cwe\u201d, \u201cus\u201d and \u201cour\u201d mean Nivam Health LLP. \u201cYou\u201d means anyone using the site."
+      ]},
+      { id: "not-advice", title: "Information, not medical advice", paras: [
+        "Everything on this site is general information about orthopaedic conditions and the treatments we offer. It is not a diagnosis and it is not a substitute for being examined by a doctor. Every patient is different, and what is right for you can only be decided in a consultation.",
+        "Recovery times, outcomes and figures described on the site are typical, not guaranteed. Your own surgeon will explain what to expect in your case."
+      ]},
+      { id: "relationship", title: "Enquiries and referrals", paras: [
+        "Sending an enquiry, a referral or your imaging through this site does not make you our patient and does not create a doctor\u2013patient relationship. That begins when you are seen in consultation.",
+        "Where our surgeons look at imaging you have sent, any view they give is preliminary and based only on what they have been sent. It is not a substitute for a consultation.",
+        "Please make sure the details you send us are accurate. If you send us information about someone else, including a patient you are referring, you confirm that they have agreed to it being shared."
+      ]},
+      { id: "costs", title: "Costs and estimates", paras: [
+        "Any prices, ranges or cost information on the site are indicative only. Your final cost depends on your clinical needs, the treatment chosen, your length of stay and your insurance cover. We will give you a written estimate before you are admitted.",
+        "Cashless treatment depends on your insurer approving the pre-authorisation. We will help you with it, but the decision is your insurer\u2019s."
+      ]},
+      { id: "accuracy", title: "Accuracy of the site", paras: [
+        "We take care to keep the site accurate and up to date, but we cannot promise that every page is complete or current at all times. Services, surgeons, facilities and timings may change without notice.",
+        "We may update, suspend or withdraw any part of the site at any time."
+      ]},
+      { id: "use", title: "How you may use the site", paras: [
+        "You may use the site for your own personal, non-commercial purposes. You must not use it for anything unlawful, try to gain unauthorised access to it, interfere with how it works, or use automated tools to copy its content."
+      ]},
+      { id: "ip", title: "Our content", paras: [
+        "The text, photographs, illustrations, logos and design of this site belong to Nivam Health LLP or are used with permission. The names Nivam Ortho and STARR Knee\u2122, and our logos, are ours. You may not copy, republish or use them without our written permission, other than for personal reference.",
+        "Names of implant, robotic and insurance companies mentioned on the site belong to their respective owners."
+      ]},
+      { id: "links", title: "Links to other websites", paras: [
+        "The site may link to other websites, such as maps, insurers or partner hospitals. We do not control those sites and are not responsible for their content or how they handle your information."
+      ]},
+      { id: "liability", title: "Limits of our responsibility", paras: [
+        "To the extent permitted by law, we are not liable for any loss arising from your reliance on information on this site, or from the site being unavailable. Nothing in these terms limits any liability that cannot be limited under Indian law, or any responsibility we have for your clinical care, which is governed separately."
+      ]},
+      { id: "law", title: "Governing law", paras: [
+        "These terms are governed by the laws of India. Any dispute relating to them will be subject to the exclusive jurisdiction of the courts in Mumbai."
+      ]},
+      { id: "changes", title: "Changes to these terms", paras: [
+        "We may update these terms from time to time. The version and date at the top of this page show when they were last changed. Continuing to use the site after a change means you accept the updated terms."
+      ]}
+    ];
+    return {
+      navPos: this.state.wide ? 'sticky' : 'static',
+      sections: raw.map(s => Object.assign({}, s, { href: '#' + s.id })),
+      contacts: [
+        { label: "Company", value: "Nivam Health LLP" },
+        { label: "Email", value: "nivamhealth@gmail.com" },
+        { label: "Address", value: "2, Plot 122/128, 2 India House, Kemps Corner, Gowalia Tank, Gamdevi Police Station, Mumbai 400026" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
