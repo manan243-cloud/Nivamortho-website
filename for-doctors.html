@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script id="nivam-hash-scroll">(function(){var h=location.hash;if(!h||h.length<2)return;var id=decodeURIComponent(h.slice(1)),n=0;function go(e){var hd=document.querySelector('header'),off=0;if(hd){var p=getComputedStyle(hd).position;if(p==='sticky'||p==='fixed')off=hd.offsetHeight}window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-off)}var t=setInterval(function(){var e=document.getElementById(id);if(e){clearInterval(t);setTimeout(function(){go(e)},100);setTimeout(function(){go(e)},700)}else if(++n>120)clearInterval(t)},50)})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>For Doctors | Referrals, Fellowship &amp; Careers | Nivam Ortho</title>
+<meta name="description" content="Refer a patient with a same-day response, train in high-volume orthopaedic theatres through our fellowship programme, or join the practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#EFECE2"></rect><text x="50" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="44" fill="#3A6795">N</text></svg></template>
+<script src="nivam-forms.js"></script>
+</helmet>
+
+<div style="font-family:'DM Sans',sans-serif;color:#52443B;background:#EFECE2">
+
+  <header style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(20px,4vw,56px);background:#EFECE2;position:sticky;top:0;z-index:20">
+    <a href="index.html"><img src="assets/nivam-logo-blue.png" alt="Nivam Ortho" width="866" height="278" style="height:clamp(34px,7vw,48px);width:auto;display:block"></a>
+    <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+      <nav aria-label="Main" style="display:flex;align-items:center;gap:24px;font-size:14.5px;white-space:nowrap">
+        <a href="index.html#care">Our values</a>
+        <a href="our-team.html">Our team</a>
+        <div onMouseEnter="{{ openT }}" onMouseLeave="{{ ddClose }}" onFocus="{{ openT }}" onBlur="{{ ddBlur }}" onKeyDown="{{ ddKey }}" style="position:relative"><a aria-haspopup="true" aria-expanded="{{ ddTStr }}" href="treatments.html">Treatments<span aria-hidden="true" style="font-size:10px;margin-left:5px;position:relative;top:-1px">▾</span></a><sc-if value="{{ ddT }}"><div onClick="{{ ddClose }}" style="position:absolute;top:100%;left:-22px;padding-top:14px;z-index:40"><div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:8px;box-shadow:0 18px 40px rgba(62,51,44,0.16);padding:10px 0;min-width:240px;display:flex;flex-direction:column"><a href="treatments.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">All treatments</a><a href="knee-replacement.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Knee arthritis</a><a href="partial-knee-replacement.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Partial knee replacement</a><a href="hip-replacement.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Hip arthritis</a><a href="back-pain.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Back pain</a><a href="sports-injuries.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Sports injuries</a><a href="fractures-trauma.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Fractures</a><a href="treatments.html#general" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">General orthopaedics</a><a href="non-operative-care.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Non-operative care</a></div></div></sc-if></div>
+        <div onMouseEnter="{{ openC }}" onMouseLeave="{{ ddClose }}" onFocus="{{ openC }}" onBlur="{{ ddBlur }}" onKeyDown="{{ ddKey }}" style="position:relative"><a aria-haspopup="true" aria-expanded="{{ ddCStr }}" href="index.html#centres">Centres<span aria-hidden="true" style="font-size:10px;margin-left:5px;position:relative;top:-1px">▾</span></a><sc-if value="{{ ddC }}"><div onClick="{{ ddClose }}" style="position:absolute;top:100%;left:-22px;padding-top:14px;z-index:40"><div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:8px;box-shadow:0 18px 40px rgba(62,51,44,0.16);padding:10px 0;min-width:240px;display:flex;flex-direction:column"><a href="index.html#surgery-centres" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Surgery centres</a><a href="index.html#clinic" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Outpatient clinic</a><a href="surya-hospitals.html" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Our association with Surya Hospitals</a></div></div></sc-if></div>
+        <div onMouseEnter="{{ openI }}" onMouseLeave="{{ ddClose }}" onFocus="{{ openI }}" onBlur="{{ ddBlur }}" onKeyDown="{{ ddKey }}" style="position:relative"><a aria-haspopup="true" aria-expanded="{{ ddIStr }}" href="international.html">International patients<span aria-hidden="true" style="font-size:10px;margin-left:5px;position:relative;top:-1px">▾</span></a><sc-if value="{{ ddI }}"><div onClick="{{ ddClose }}" style="position:absolute;top:100%;left:-22px;padding-top:14px;z-index:40"><div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:8px;box-shadow:0 18px 40px rgba(62,51,44,0.16);padding:10px 0;min-width:240px;display:flex;flex-direction:column"><a href="international.html#process" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">How it works</a><a href="international.html#why" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Why patients travel to us</a><a href="international.html#stay" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">How long you will stay</a><a href="international.html#arranged" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">What we arrange</a><a href="international.html#cost" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Costs</a><a href="international.html#after" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">After you go home</a><a href="international.html#questions" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Questions</a><a href="international.html#enquire" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Send us your scans</a></div></div></sc-if></div>
+        <a href="research.html">Our research</a>
+        <div onMouseEnter="{{ openD }}" onMouseLeave="{{ ddClose }}" onFocus="{{ openD }}" onBlur="{{ ddBlur }}" onKeyDown="{{ ddKey }}" style="position:relative"><a aria-haspopup="true" aria-expanded="{{ ddDStr }}" href="#" style="color:#3A6795">For doctors<span aria-hidden="true" style="font-size:10px;margin-left:5px;position:relative;top:-1px">▾</span></a><sc-if value="{{ ddD }}"><div onClick="{{ ddClose }}" style="position:absolute;top:100%;left:-22px;padding-top:14px;z-index:40"><div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:8px;box-shadow:0 18px 40px rgba(62,51,44,0.16);padding:10px 0;min-width:240px;display:flex;flex-direction:column"><a href="for-doctors.html#refer" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Refer a patient</a><a href="for-doctors.html#fellowship" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Fellowship</a><a href="for-doctors.html#join" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Join the practice</a><a href="for-doctors.html#contact" style="padding:9px 22px;font-size:14.5px;white-space:nowrap" style-hover="background:#F3F0E7">Contact</a></div></div></sc-if></div>
+      </nav>
+      <div style="display:flex;align-items:center;gap:20px">
+        <span style="display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline"><a href="tel:+918779234975" style="font-size:14.5px;color:#6E6055">+91 87792 34975</a><span aria-hidden="true" style="font-size:14.5px;color:#6E6055">/</span><a href="tel:+918356070951" style="font-size:14.5px;color:#6E6055">+91 83560 70951</a></span>
+        <a href="#refer" style="background:#52443B;color:#EFECE2;padding:12px 22px;border-radius:100px;font-size:14.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center">Refer a patient</a>
+      </div>
+    </sc-if>
+    <sc-if value="{{ narrow }}">
+      <div style="display:flex;align-items:center;gap:10px">
+        <a href="tel:+918779234975" aria-label="Call Nivam Ortho" style="border:1px solid #CDB7A3;color:#52443B;padding:11px 18px;border-radius:100px;font-size:14.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center">Call</a>
+        <button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpenStr }}" aria-label="Menu" style="background:none;border:1px solid #CDB7A3;color:#52443B;padding:11px 18px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:14.5px;font-weight:500;min-height:44px;cursor:pointer">{{ menuLabel }}</button>
+      </div>
+    </sc-if>
+  </header>
+
+  <sc-if value="{{ menuOpen }}">
+    <nav aria-label="Main" onClick="{{ closeMenu }}" style="position:fixed;top:80px;right:12px;z-index:30;width:min(320px,calc(100vw - 24px));max-height:calc(100vh - 96px);overflow-y:auto;background:#FBFAF6;border:1px solid #DCD6C6;border-radius:8px;box-shadow:0 18px 40px rgba(62,51,44,0.18);padding:8px 22px 20px;display:flex;flex-direction:column;font-size:17px">
+      <a href="index.html#care" style="padding:13px 0;border-bottom:1px solid #E6E1D2">Our values</a>
+      <a href="our-team.html" style="padding:13px 0;border-bottom:1px solid #E6E1D2">Our team</a>
+      <div style="display:flex;align-items:center;border-bottom:1px solid #E6E1D2"><a href="treatments.html" style="flex:1;padding:13px 0;">Treatments</a><button type="button" onClick="{{ mmT }}" aria-expanded="{{ mmTStr }}" aria-label="Show treatments pages" style="background:none;border:none;min-width:44px;min-height:44px;font-family:'DM Sans',sans-serif;font-size:20px;color:#52443B;cursor:pointer">{{ mmTSign }}</button></div><sc-if value="{{ mmTOpen }}"><div style="display:flex;flex-direction:column;padding:2px 0 10px 16px;border-bottom:1px solid #E6E1D2"><a href="treatments.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">All treatments</a><a href="knee-replacement.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Knee arthritis</a><a href="partial-knee-replacement.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Partial knee replacement</a><a href="hip-replacement.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Hip arthritis</a><a href="back-pain.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Back pain</a><a href="sports-injuries.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Sports injuries</a><a href="fractures-trauma.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Fractures</a><a href="treatments.html#general" style="padding:9px 0;font-size:15.5px;color:#5E5044">General orthopaedics</a><a href="non-operative-care.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Non-operative care</a></div></sc-if>
+      <div style="display:flex;align-items:center;border-bottom:1px solid #E6E1D2"><a href="index.html#centres" style="flex:1;padding:13px 0;">Centres</a><button type="button" onClick="{{ mmC }}" aria-expanded="{{ mmCStr }}" aria-label="Show centres pages" style="background:none;border:none;min-width:44px;min-height:44px;font-family:'DM Sans',sans-serif;font-size:20px;color:#52443B;cursor:pointer">{{ mmCSign }}</button></div><sc-if value="{{ mmCOpen }}"><div style="display:flex;flex-direction:column;padding:2px 0 10px 16px;border-bottom:1px solid #E6E1D2"><a href="index.html#surgery-centres" style="padding:9px 0;font-size:15.5px;color:#5E5044">Surgery centres</a><a href="index.html#clinic" style="padding:9px 0;font-size:15.5px;color:#5E5044">Outpatient clinic</a><a href="surya-hospitals.html" style="padding:9px 0;font-size:15.5px;color:#5E5044">Our association with Surya Hospitals</a></div></sc-if>
+      <div style="display:flex;align-items:center;border-bottom:1px solid #E6E1D2"><a href="international.html" style="flex:1;padding:13px 0;">International patients</a><button type="button" onClick="{{ mmI }}" aria-expanded="{{ mmIStr }}" aria-label="Show international patients pages" style="background:none;border:none;min-width:44px;min-height:44px;font-family:'DM Sans',sans-serif;font-size:20px;color:#52443B;cursor:pointer">{{ mmISign }}</button></div><sc-if value="{{ mmIOpen }}"><div style="display:flex;flex-direction:column;padding:2px 0 10px 16px;border-bottom:1px solid #E6E1D2"><a href="international.html#process" style="padding:9px 0;font-size:15.5px;color:#5E5044">How it works</a><a href="international.html#why" style="padding:9px 0;font-size:15.5px;color:#5E5044">Why patients travel to us</a><a href="international.html#stay" style="padding:9px 0;font-size:15.5px;color:#5E5044">How long you will stay</a><a href="international.html#arranged" style="padding:9px 0;font-size:15.5px;color:#5E5044">What we arrange</a><a href="international.html#cost" style="padding:9px 0;font-size:15.5px;color:#5E5044">Costs</a><a href="international.html#after" style="padding:9px 0;font-size:15.5px;color:#5E5044">After you go home</a><a href="international.html#questions" style="padding:9px 0;font-size:15.5px;color:#5E5044">Questions</a><a href="international.html#enquire" style="padding:9px 0;font-size:15.5px;color:#5E5044">Send us your scans</a></div></sc-if>
+      <a href="research.html" style="padding:13px 0;border-bottom:1px solid #E6E1D2">Our research</a>
+      <div style="display:flex;align-items:center;border-bottom:1px solid #E6E1D2"><a href="#" style="flex:1;padding:13px 0;color:#3A6795">For doctors</a><button type="button" onClick="{{ mmD }}" aria-expanded="{{ mmDStr }}" aria-label="Show for doctors pages" style="background:none;border:none;min-width:44px;min-height:44px;font-family:'DM Sans',sans-serif;font-size:20px;color:#52443B;cursor:pointer">{{ mmDSign }}</button></div><sc-if value="{{ mmDOpen }}"><div style="display:flex;flex-direction:column;padding:2px 0 10px 16px;border-bottom:1px solid #E6E1D2"><a href="for-doctors.html#refer" style="padding:9px 0;font-size:15.5px;color:#5E5044">Refer a patient</a><a href="for-doctors.html#fellowship" style="padding:9px 0;font-size:15.5px;color:#5E5044">Fellowship</a><a href="for-doctors.html#join" style="padding:9px 0;font-size:15.5px;color:#5E5044">Join the practice</a><a href="for-doctors.html#contact" style="padding:9px 0;font-size:15.5px;color:#5E5044">Contact</a></div></sc-if>
+      <a href="#refer" style="background:#52443B;color:#EFECE2;padding:12px 22px;border-radius:100px;font-size:14.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;margin-top:18px;justify-content:center">Refer a patient</a>
+    </nav>
+  </sc-if>
+
+  <section style="background:#52443B;color:#EFECE2">
+    <div style="max-width:1560px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,4vw,56px)">
+      <p style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:#CDB7A3;margin:0 0 26px">For doctors</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,5vw,80px);margin-bottom:clamp(44px,5vw,68px)">
+        <h1 style="font-family:'Marcellus',serif;font-size:clamp(34px,5.4vw,62px);line-height:1.08;margin:0;color:#FBFAF6">For colleagues</h1>
+        <p style="font-size:clamp(17px,1.6vw,19px);line-height:1.62;margin:0;color:#CDB7A3;max-width:34em;text-wrap:pretty">Whether you are sending us a patient, learning arthroplasty or spine surgery, or thinking about where to build a practice — the door is open.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(20px,2.2vw,28px)">
+        <sc-for list="{{ paths }}" as="p" hint-placeholder-count="3">
+          <a href="{{ p.href }}" style="border-top:1px solid #6A5A4E;padding-top:24px;color:#EFECE2;display:flex;flex-direction:column;gap:10px">
+            <span style="font-family:'Marcellus',serif;font-size:26px;color:#FBFAF6">{{ p.title }}</span>
+            <span style="font-size:15px;color:#CDB7A3">{{ p.action }}</span>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="refer" style="max-width:1560px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(38px,5vw,80px);align-items:start">
+      <div>
+        <span style="font-size:12.5px;letter-spacing:0.16em;text-transform:uppercase;color:#6E6055">Refer a patient</span>
+        <h2 style="font-family:'Marcellus',serif;font-size:clamp(26px,3.6vw,40px);line-height:1.14;margin:16px 0 18px;color:#3E332C">Send us a patient</h2>
+        <p style="font-size:clamp(16px,1.4vw,17.5px);line-height:1.65;margin:0 0 22px;color:#5E5044;max-width:34em">Same-day response, and optimized communication channels to ensure the best care for your patients.</p>
+        <p style="font-size:15.5px;line-height:1.6;margin:0;color:#5E5044">For an urgent referral, call <span style="display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline"><a href="tel:+918779234975" style="color:#3A6795">+91 87792 34975</a><span aria-hidden="true" style="color:#3A6795">/</span><a href="tel:+918356070951" style="color:#3A6795">+91 83560 70951</a></span>.</p>
+      </div>
+      <div style="background:#FBFAF6;border:1px solid #DCD6C6;border-radius:6px;padding:clamp(28px,3vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px">
+        <p style="grid-column:1/-1;font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3A6795;margin:0">Your details</p>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Your name
+          <input type="text" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Hospital or clinic
+          <input type="text" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Phone
+          <input type="tel" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Email
+          <input type="email" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <p style="grid-column:1/-1;font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3A6795;margin:14px 0 0;padding-top:18px;border-top:1px solid #DCD6C6">The patient</p>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Patient name
+          <input type="text" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Patient phone
+          <input type="tel" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Condition
+          <select style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+            <option>Knee arthritis</option>
+            <option>Hip arthritis</option>
+            <option>Back pain</option>
+            <option>Neck pain</option>
+            <option>Spine surgery</option>
+            <option>Sports injury</option>
+            <option>Fracture</option>
+            <option>Revision surgery</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Urgency
+          <select style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+            <option>Routine</option>
+            <option>Within a week</option>
+            <option>Urgent — today</option>
+          </select>
+        </label>
+        <label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Clinical notes
+          <textarea rows="4" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0;resize:vertical"></textarea>
+        </label>
+        <div style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff;border:1px dashed #CDB7A3;border-radius:6px;padding:20px">
+            <span style="font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Imaging or reports</span>
+            <p style="font-size:14.5px;line-height:1.55;margin:0;color:#5E5044">Once we receive the referral, we will ask for imaging and reports on WhatsApp.</p>
+          </div>
+        <label style="grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:14.5px;line-height:1.55;color:#5E5044">
+          <input type="checkbox" style="width:20px;height:20px;margin:2px 0 0;accent-color:#52443B">
+          <span>The patient has agreed to their details being shared with Nivam Ortho for this referral. <a href="privacy.html" style="color:#3A6795">Privacy notice</a></span>
+        </label>
+        <button data-form="referral" type="button" style="grid-column:1/-1;background:#B03A18;color:#fff;border:none;padding:17px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;cursor:pointer;margin-top:4px;min-height:44px">Send referral</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="fellowship" style="background:#FBFAF6">
+    <div style="max-width:1560px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,56px)">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(38px,5vw,80px);margin-bottom:clamp(44px,5vw,64px)">
+        <div>
+          <span style="font-size:12.5px;letter-spacing:0.16em;text-transform:uppercase;color:#6E6055">Train with us</span>
+          <h2 style="font-family:'Marcellus',serif;font-size:clamp(26px,3.6vw,40px);line-height:1.14;margin:16px 0 0;color:#3E332C">Fellowship programme</h2>
+        </div>
+        <div style="max-width:40em">
+          <p style="font-size:clamp(16px,1.4vw,17.5px);line-height:1.65;margin:0 0 18px;color:#5E5044">Our fellowship programmes put you in high-volume theatres from week one, across arthroplasty, sports, trauma and spine.</p>
+          <a href="#contact" style="font-size:15.5px;color:#3A6795">Enquire about the next intake →</a>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:clamp(28px,3.5vw,52px);border-top:1px solid #DCD6C6;padding-top:clamp(28px,3vw,38px)">
+        <sc-for list="{{ fellowships }}" as="f" hint-placeholder-count="4">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <span style="font-family:'Marcellus',serif;font-size:clamp(21px,2.2vw,26px);line-height:1.15;color:#3E332C">{{ f.title }}</span>
+            <span style="font-size:16px;line-height:1.6;color:#5E5044;max-width:24em">{{ f.body }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="max-width:1560px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(38px,5vw,80px)">
+      <div>
+        <span style="font-size:12.5px;letter-spacing:0.16em;text-transform:uppercase;color:#6E6055">Join the practice</span>
+        <h2 style="font-family:'Marcellus',serif;font-size:clamp(26px,3.6vw,40px);line-height:1.14;margin:16px 0 0;color:#3E332C">What we offer surgeons</h2>
+      </div>
+      <div style="max-width:40em">
+        <p style="font-size:clamp(16px,1.4vw,17.5px);line-height:1.65;margin:0 0 18px;color:#5E5044">We look for surgeons with the right values - ethics and compassion. Once we are aligned on values, we will work hard to support you at every stage of your career, and help you build a fulfilling clinical practice.</p>
+        <a href="#contact" style="font-size:15.5px;color:#3A6795">Start a conversation →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#3A6795">
+    <div style="max-width:1180px;margin:0 auto;padding:clamp(52px,7.5vw,96px) clamp(20px,4vw,56px);text-align:center;color:#fff">
+      <h2 style="font-family:'Marcellus',serif;font-size:clamp(29px,4.2vw,46px);line-height:1.12;margin:0 0 18px">Get in touch</h2>
+      <p style="font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.6;max-width:30em;margin:0 auto 44px;opacity:0.95">About a fellowship, or about joining the practice.</p>
+      <div style="background:#FBFAF6;border-radius:6px;padding:clamp(22px,5vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;text-align:left;max-width:760px;margin:0 auto">
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Full name
+          <input type="text" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Current position
+          <input type="text" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Phone
+          <input type="tel" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Email
+          <input type="email" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+        </label>
+        <label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">I am interested in
+          <select style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+            <option>Arthroplasty fellowship</option>
+            <option>Sports fellowship</option>
+            <option>Trauma fellowship</option>
+            <option>Spine fellowship</option>
+            <option>Joining the practice</option>
+          </select>
+        </label>
+        <label style="grid-column:1/-1;display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Message
+          <textarea rows="4" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0;resize:vertical"></textarea>
+        </label>
+        <p style="grid-column:1/-1;font-size:14.5px;line-height:1.55;margin:0;color:#5E5044">We will reply by email and ask for your CV.</p>
+        <button data-form="careers" type="button" style="grid-column:1/-1;background:#B03A18;color:#fff;border:none;padding:17px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;cursor:pointer;margin-top:8px;min-height:44px">Send</button>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#EFECE2;padding:clamp(48px,7vw,72px) clamp(20px,4vw,56px) 44px;border-top:1px solid #DCD6C6">
+    <div style="max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:48px;padding-bottom:44px">
+      <div>
+        <img src="assets/nivam-logo-ink.png" alt="Nivam Ortho" width="866" height="278" style="height:38px;width:auto;display:block;margin-bottom:20px">
+        <p style="font-size:15px;line-height:1.6;margin:0;max-width:24em;color:#5E5044">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Treatments</div>
+        <a href="knee-replacement.html">Knee arthritis</a>
+        <a href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a href="hip-replacement.html">Hip arthritis</a>
+        <a href="back-pain.html">Back pain</a>
+        <a href="sports-injuries.html">Sports injuries</a>
+        <a href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Nivam</div>
+        <a href="index.html#care">Our values</a>
+        <a href="our-team.html">Our team</a>
+        <a href="index.html#centres">Our centres</a>
+        <a href="patient-stories.html">Patient stories</a>
+        <a href="international.html">International patients</a>
+        <a href="research.html">Our research</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px;font-size:14.5px">
+        <div style="font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;color:#6E6055;margin-bottom:6px">Professionals</div>
+        <a href="#refer">Refer a patient</a>
+        <a href="#fellowship">Fellowship</a>
+        <a href="#join">Careers</a>
+      </div>
+    </div>
+    <div style="max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13.5px;color:#6E6055;border-top:1px solid #DCD6C6;padding-top:24px">
+      <span>© 2026 Nivam Health LLP</span>
+      <span><a href="privacy.html" style="color:#6E6055">Privacy notice</a> · <a href="terms.html" style="color:#6E6055">Terms</a></span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { wide: true, menuOpen: false };
+
+  componentDidMount() {
+    this.sync = () => {
+      const wide = window.innerWidth >= 1240;
+      this.setState(st => (st.wide === wide ? null : { wide, menuOpen: false }));
+    };
+    this.sync();
+    window.addEventListener('resize', this.sync);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this.sync);
+  }
+
+  renderVals() {
+    return {
+      ddT: this.state.dd === 't', ddI: this.state.dd === 'i', ddD: this.state.dd === 'd',
+      ddTStr: this.state.dd === 't' ? 'true' : 'false', ddIStr: this.state.dd === 'i' ? 'true' : 'false', ddDStr: this.state.dd === 'd' ? 'true' : 'false',
+      openT: () => this.setState({ dd: 't' }), openI: () => this.setState({ dd: 'i' }), openD: () => this.setState({ dd: 'd' }),
+      ddClose: () => this.setState({ dd: null }),
+      ddBlur: e => { if (!e.currentTarget.contains(e.relatedTarget)) this.setState({ dd: null }); },
+      ddKey: e => { if (e.key === 'Escape') this.setState({ dd: null }); },
+      ddC: this.state.dd === 'c', ddCStr: this.state.dd === 'c' ? 'true' : 'false', openC: () => this.setState({ dd: 'c' }),
+      ...['T', 'I', 'D', 'C'].reduce((o, K) => { const on = this.state.mm === K; o['mm' + K] = e => { e.stopPropagation(); this.setState(st => ({ mm: st.mm === K ? null : K })); }; o['mm' + K + 'Open'] = on; o['mm' + K + 'Str'] = on ? 'true' : 'false'; o['mm' + K + 'Sign'] = on ? '−' : '+'; return o; }, {}),
+      wide: this.state.wide,
+      narrow: !this.state.wide,
+      menuOpen: this.state.menuOpen,
+      menuOpenStr: this.state.menuOpen ? 'true' : 'false',
+      menuLabel: this.state.menuOpen ? 'Close' : 'Menu',
+      toggleMenu: () => this.setState(st => ({ menuOpen: !st.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      paths: [
+        { title: "Refer a patient", action: "Referral form →", href: "#refer" },
+        { title: "Train with us", action: "Fellowship programme →", href: "#fellowship" },
+        { title: "Join the practice", action: "What we offer surgeons →", href: "#join" }
+      ],
+      fellowships: [
+        { title: "Arthroplasty", body: "Primary, partial and revision knee and hip replacement, including robotic surgery." },
+        { title: "Sports", body: "Arthroscopic knee and shoulder surgery, and return-to-sport rehabilitation." },
+        { title: "Trauma", body: "Community fracture care, including expedited hip fracture surgery." },
+        { title: "Spine", body: "Structured conservative care, injections, and minimally invasive spine surgery." }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

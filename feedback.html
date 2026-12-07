@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script id="nivam-hash-scroll">(function(){var h=location.hash;if(!h||h.length<2)return;var id=decodeURIComponent(h.slice(1)),n=0;function go(e){var hd=document.querySelector('header'),off=0;if(hd){var p=getComputedStyle(hd).position;if(p==='sticky'||p==='fixed')off=hd.offsetHeight}window.scrollTo(0,e.getBoundingClientRect().top+window.scrollY-off)}var t=setInterval(function(){var e=document.getElementById(id);if(e){clearInterval(t);setTimeout(function(){go(e)},100);setTimeout(function(){go(e)},700)}else if(++n>120)clearInterval(t)},50)})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Nivam Ortho website feedback</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #3A6795; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#EFECE2"></rect><text x="50" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="44" fill="#3A6795">N</text></svg></template>
+<script src="nivam-forms.js"></script>
+</helmet>
+
+<div style="font-family:'DM Sans',sans-serif;color:#52443B;background:#EFECE2;min-height:100vh">
+  <header style="padding:14px clamp(20px,4vw,56px);display:flex;align-items:center">
+    <img src="assets/nivam-logo-blue.png" alt="Nivam Ortho" width="866" height="278" style="height:clamp(34px,7vw,44px);width:auto;display:block">
+  </header>
+
+  <main style="max-width:860px;margin:0 auto;padding:clamp(32px,6vw,72px) clamp(20px,4vw,56px) 96px">
+    <p style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:#6E6055;margin:0 0 22px">Website feedback</p>
+    <h1 style="font-family:'Marcellus',serif;font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 22px;color:#3E332C;text-wrap:pretty">Tell us what you think of the new website</h1>
+    <p style="font-size:clamp(16.5px,1.5vw,18px);line-height:1.6;margin:0 0 44px;max-width:36em">Open each page below and rate its sections for content (the words) and design (the look). Comments are optional. Skip anything you didn’t see. Your answers are saved on this device as you go, so you can close this and come back.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-bottom:48px">
+      <label style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Your name *
+        <input type="text" value="{{ name }}" onChange="{{ onName }}" style="border:1px solid #DCD6C6;background:#fff;padding:14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;color:#52443B;text-transform:none;letter-spacing:0">
+      </label>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <span style="font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055">Viewed mostly on</span>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <sc-for list="{{ deviceBtns }}" as="b" hint-placeholder-count="3">
+            <button type="button" onClick="{{ b.onClick }}" style="background:{{ b.bg }};color:{{ b.fg }};border:1px solid {{ b.bd }};padding:11px 18px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:14.5px;min-height:44px;cursor:pointer">{{ b.label }}</button>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <sc-for list="{{ pages }}" as="p" hint-placeholder-count="12">
+        <section style="background:#FBFAF6;border-radius:6px;overflow:hidden">
+          <button type="button" onClick="{{ p.toggle }}" aria-expanded="{{ p.expanded }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(18px,3vw,28px);background:none;border:0;cursor:pointer;text-align:left;font-family:'DM Sans',sans-serif;color:#52443B;min-height:44px">
+            <span style="font-family:'Marcellus',serif;font-size:clamp(20px,2.2vw,24px);color:#3E332C">{{ p.name }}</span>
+            <span style="display:flex;align-items:center;gap:14px;font-size:14px;color:#6E6055;white-space:nowrap">{{ p.progress }}<span style="font-size:20px;line-height:1;color:#52443B">{{ p.sign }}</span></span>
+          </button>
+          <sc-if value="{{ p.open }}">
+            <div style="padding:0 clamp(18px,3vw,28px) 28px;display:flex;flex-direction:column">
+              <sc-for list="{{ p.rows }}" as="r">
+                <div style="border-top:1px solid #E6E1D2;padding:20px 0;display:flex;flex-direction:column;gap:14px">
+                  <div style="font-size:16px;font-weight:500;color:#3E332C;line-height:1.45">{{ r.name }}</div>
+                  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 24px">
+                    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+                      <span style="font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055;width:64px">Content</span>
+                      <div style="display:flex;gap:6px;flex-wrap:wrap">
+                        <sc-for list="{{ r.c }}" as="b">
+                          <button type="button" onClick="{{ b.onClick }}" style="background:{{ b.bg }};color:{{ b.fg }};border:1px solid {{ b.bd }};padding:9px 14px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:14px;min-height:44px;cursor:pointer">{{ b.label }}</button>
+                        </sc-for>
+                      </div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+                      <span style="font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#6E6055;width:64px">Design</span>
+                      <div style="display:flex;gap:6px;flex-wrap:wrap">
+                        <sc-for list="{{ r.d }}" as="b">
+                          <button type="button" onClick="{{ b.onClick }}" style="background:{{ b.bg }};color:{{ b.fg }};border:1px solid {{ b.bd }};padding:9px 14px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:14px;min-height:44px;cursor:pointer">{{ b.label }}</button>
+                        </sc-for>
+                      </div>
+                    </div>
+                  </div>
+                  <textarea rows="2" placeholder="Comments (optional)" value="{{ r.text }}" onChange="{{ r.onText }}" style="border:1px solid #DCD6C6;background:#fff;padding:12px 14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.5;color:#52443B;resize:vertical;width:100%"></textarea>
+                </div>
+              </sc-for>
+              <label style="border-top:1px solid #E6E1D2;padding-top:20px;display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500;color:#3E332C">Anything else about this page?
+                <textarea rows="3" value="{{ p.note }}" onChange="{{ p.onNote }}" style="border:1px solid #DCD6C6;background:#fff;padding:12px 14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;font-weight:400;line-height:1.5;color:#52443B;resize:vertical;width:100%"></textarea>
+              </label>
+            </div>
+          </sc-if>
+        </section>
+      </sc-for>
+    </div>
+
+    <section style="margin-top:64px">
+      <h2 style="font-family:'Marcellus',serif;font-weight:400;font-size:clamp(26px,3.4vw,36px);margin:0 0 32px;color:#3E332C">Overall</h2>
+      <div style="display:flex;flex-direction:column;gap:28px">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:16px;font-weight:500;color:#3E332C">Overall, how do you rate the website?</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <sc-for list="{{ starBtns }}" as="b" hint-placeholder-count="5">
+              <button type="button" onClick="{{ b.onClick }}" style="background:{{ b.bg }};color:{{ b.fg }};border:1px solid {{ b.bd }};width:48px;height:48px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:16px;cursor:pointer">{{ b.label }}</button>
+            </sc-for>
+          </div>
+          <span style="font-size:13.5px;color:#6E6055">1 = poor, 5 = excellent</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <span style="font-size:16px;font-weight:500;color:#3E332C">If you needed an orthopaedic surgeon, would this website make you want to book?</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <sc-for list="{{ bookBtns }}" as="b" hint-placeholder-count="3">
+              <button type="button" onClick="{{ b.onClick }}" style="background:{{ b.bg }};color:{{ b.fg }};border:1px solid {{ b.bd }};padding:11px 20px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:14.5px;min-height:44px;cursor:pointer">{{ b.label }}</button>
+            </sc-for>
+          </div>
+        </div>
+        <sc-for list="{{ openQs }}" as="q" hint-placeholder-count="4">
+          <label style="display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500;color:#3E332C">{{ q.label }}
+            <textarea rows="3" value="{{ q.value }}" onChange="{{ q.onChange }}" style="border:1px solid #DCD6C6;background:#fff;padding:12px 14px;border-radius:3px;font-family:'DM Sans',sans-serif;font-size:16px;font-weight:400;line-height:1.5;color:#52443B;resize:vertical;width:100%"></textarea>
+          </label>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="margin-top:64px;background:#FBFAF6;border-radius:6px;padding:clamp(24px,4vw,40px)">
+      <h2 style="font-family:'Marcellus',serif;font-weight:400;font-size:clamp(24px,3vw,32px);margin:0 0 12px;color:#3E332C">Send us your feedback</h2>
+      <p style="font-size:16px;line-height:1.6;margin:0 0 24px;max-width:34em">Press Send to send your answers straight to us. You can also share them on WhatsApp, Messages or email, download them as a file, or copy them into a message.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button type="button" onClick="{{ send }}" style="background:#B03A18;color:#fff;border:0;padding:16px 30px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;min-height:44px;cursor:pointer">Send my feedback</button>
+        <button type="button" onClick="{{ share }}" style="background:transparent;color:#52443B;border:1px solid #CDB7A3;padding:16px 30px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;min-height:44px;cursor:pointer">Share my feedback</button>
+        <button type="button" onClick="{{ download }}" style="background:transparent;color:#52443B;border:1px solid #CDB7A3;padding:16px 30px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;min-height:44px;cursor:pointer">Download my feedback</button>
+        <button type="button" onClick="{{ copy }}" style="background:transparent;color:#52443B;border:1px solid #CDB7A3;padding:16px 30px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;min-height:44px;cursor:pointer">{{ copyLabel }}</button>
+        <button type="button" onClick="{{ email }}" style="background:transparent;color:#52443B;border:1px solid #CDB7A3;padding:16px 30px;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:15.5px;font-weight:500;min-height:44px;cursor:pointer">Email it</button>
+      </div>
+      <sc-if value="{{ msg }}">
+        <p role="status" style="font-size:14.5px;color:#B03A18;margin:16px 0 0">{{ msg }}</p>
+      </sc-if>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  PAGES = [
+    ['Homepage',['Top banner: “Expert care. Humanely delivered.”','Menu / navigation bar','The surgeons who will look after you','Our core values','What we treat','Three centres, one standard','For colleagues','Cashless, and clear about cost','Booking form: “Let’s have a look at it”','Footer']],
+    ['Treatments',['Top banner: “What we treat”','Treatment list','Not sure which of these you need?']],
+    ['Knee Replacement',['Top banner: “The most practised knee surgeons in Mumbai.”','When is a replacement the right decision?','The platforms in our theatres','The twelve weeks after','Our numbers, published','What it will cost','Been told you need a knee replacement?','Questions patients ask us','Booking form: “Let’s have a look at it”']],
+    ['Partial Knee',['Top banner: “Half a knee, when half is all that is worn”','Whether you are a candidate is not a matter of preference','Partial and total, side by side','Excellence with or without the robot','The six weeks after','What it will cost','Told you need the whole knee replaced?','Questions patients ask us','Booking form: “Let’s have a look at it”']],
+    ['Hip Replacement',['Top banner: “Standing the same evening.”','Is it your hip at all?','What we hold to on every hip','What robotic assistance changes, and what it does not','What the first three months look like','Hips we see a great deal of','What it will cost','Been told you need a hip replacement?','Questions patients ask us','Booking form: “Let’s have a look at it”']],
+    ['Back Pain',['Top banner: “Most back pain gets better without an operation”','Three steps, taken in order','Structured programmes','Settling the pain so the programme can work','When surgery is needed, the smallest operation that will do it','Fusion and scoliosis','Our spine surgeons','Some back pain needs to be seen today','What it will cost','Questions patients ask us','Booking form: “Let’s have a look at it”']],
+    ['Sports Injuries',['Top banner: “Back to your sport, at the level you left it”','If it happened in the last few days','Ligaments, cartilage, and the kneecap','Instability, cuff tears, and shoulders that have simply seized','You are cleared when you pass the tests, not when the months are up','What it will cost','Been told you need an operation?','Questions patients ask us','Booking form: “Let’s have a look at it”']],
+    ['Fractures (Trauma)',['Top banner: “When you fall, we help you back up”','Care planned around the fracture, and the person','Neck of femur and intertrochanteric fractures are an emergency in an unglamorous way','The everyday fractures, and the difficult ones behind an implant','Treat the bone, not only the break','We are a specialist centre, not a trauma bay','Cost, when there is no time to plan','Unsure about a fracture already being treated?','Questions families ask us','If it is today, call us']],
+    ['International',['Top banner: “Travel for the expertise. Not for the discount.”','Five steps, and we do three of them','Why patients cross a border for this','How long you will be here','What your coordinator handles','What it costs, and what that buys','Going home is not the end of it','What patients ask before they book','Send us your scans']],
+    ['For Doctors',['Top banner: “For colleagues”','Send us a patient','Fellowship programme','What we offer surgeons','Get in touch']],
+    ['Terms of Use',['Whole page']],
+    ['Privacy Notice',['Whole page']]
+  ];
+  SCALE = ['Good','OK','Needs work'];
+  OPEN = [['confusing','What was confusing or hard to find?'],['missing','What is missing?'],['liked','What did you like most?'],['other','Any other comments?']];
+  KEY = 'nivam-feedback-v1';
+  state = (() => {
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem('nivam-feedback-v1') || '{}'); } catch (e) {}
+    return { name: '', device: '', a: {}, notes: {}, stars: 0, book: '', open: {}, openIdx: 0, msg: '', copied: false, ...saved };
+  })();
+  save(patch) {
+    this.setState(patch, () => {
+      const { name, device, a, notes, stars, book, open } = this.state;
+      try { localStorage.setItem(this.KEY, JSON.stringify({ name, device, a, notes, stars, book, open })); } catch (e) {}
+    });
+  }
+  btn(label, on, onClick) {
+    return { label, onClick, bg: on ? '#52443B' : 'transparent', fg: on ? '#EFECE2' : '#52443B', bd: on ? '#52443B' : '#CDB7A3' };
+  }
+  setRow(k, field, v) {
+    const a = { ...this.state.a }; const r = { ...(a[k] || {}) };
+    r[field] = r[field] === v && field !== 't' ? '' : v; a[k] = r; this.save({ a, msg: '' });
+  }
+  text() {
+    const s = this.state; const L = [];
+    L.push('NIVAM ORTHO WEBSITE FEEDBACK');
+    L.push('Reviewer: ' + (s.name || '(no name)'));
+    if (s.device) L.push('Viewed on: ' + s.device);
+    L.push('Date: ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }));
+    this.PAGES.forEach(([p, secs]) => {
+      const out = [];
+      secs.forEach(sec => {
+        const r = s.a[p + '|' + sec]; if (!r || !(r.c || r.d || (r.t || '').trim())) return;
+        out.push('• ' + sec);
+        const parts = []; if (r.c) parts.push('Content: ' + r.c); if (r.d) parts.push('Design: ' + r.d);
+        if (parts.length) out.push('  ' + parts.join('  |  '));
+        if ((r.t || '').trim()) out.push('  Comment: ' + r.t.trim());
+      });
+      if ((s.notes[p] || '').trim()) out.push('• Page overall: ' + s.notes[p].trim());
+      L.push(''); L.push('=== ' + p.toUpperCase() + ' ===');
+      L.push(...(out.length ? out : ['(no feedback)']));
+    });
+    L.push(''); L.push('=== OVERALL ===');
+    L.push('Rating: ' + (s.stars ? s.stars + ' / 5' : '(not given)'));
+    L.push('Would book: ' + (s.book || '(not given)'));
+    this.OPEN.forEach(([k, q]) => { if ((s.open[k] || '').trim()) L.push(q + '\n  ' + s.open[k].trim()); });
+    return L.join('\n');
+  }
+  check() {
+    if (!this.state.name.trim()) { this.setState({ msg: 'Please add your name at the top first.' }); return false; }
+    return true;
+  }
+  renderVals() {
+    const s = this.state;
+    const pages = this.PAGES.map(([p, secs], i) => {
+      const open = s.openIdx === i;
+      let done = 0;
+      const rows = secs.map(sec => {
+        const k = p + '|' + sec; const r = s.a[k] || {};
+        if (r.c || r.d || (r.t || '').trim()) done++;
+        return {
+          name: sec, text: r.t || '',
+          onText: e => this.setRow(k, 't', e.target.value),
+          c: this.SCALE.map(v => this.btn(v, r.c === v, () => this.setRow(k, 'c', v))),
+          d: this.SCALE.map(v => this.btn(v, r.d === v, () => this.setRow(k, 'd', v)))
+        };
+      });
+      return {
+        name: p, open, expanded: open ? 'true' : 'false', sign: open ? '−' : '+', rows,
+        progress: done ? done + ' of ' + secs.length : '',
+        toggle: () => this.setState({ openIdx: open ? -1 : i }),
+        note: s.notes[p] || '', onNote: e => this.save({ notes: { ...s.notes, [p]: e.target.value } })
+      };
+    });
+    return {
+      name: s.name, onName: e => this.save({ name: e.target.value, msg: '' }),
+      deviceBtns: ['Phone', 'Computer', 'Tablet'].map(v => this.btn(v, s.device === v, () => this.save({ device: s.device === v ? '' : v }))),
+      pages,
+      starBtns: [1, 2, 3, 4, 5].map(n => this.btn(String(n), s.stars === n, () => this.save({ stars: s.stars === n ? 0 : n }))),
+      bookBtns: ['Yes', 'Maybe', 'No'].map(v => this.btn(v, s.book === v, () => this.save({ book: s.book === v ? '' : v }))),
+      openQs: this.OPEN.map(([k, label]) => ({ label, value: s.open[k] || '', onChange: e => this.save({ open: { ...s.open, [k]: e.target.value } }) })),
+      msg: s.msg, copyLabel: s.copied ? 'Copied' : 'Copy text',
+      download: () => {
+        if (!this.check()) return;
+        const blob = new Blob([this.text()], { type: 'text/plain' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+        a.download = 'Nivam feedback - ' + s.name.trim() + '.txt'; document.body.appendChild(a); a.click(); a.remove();
+        this.setState({ msg: 'Downloaded. Now send the file to us on WhatsApp or email.' });
+      },
+      send: () => {
+        if (!this.check()) return;
+        if (!window.nivamSend) return this.setState({ msg: 'Sending isn’t available right now. Please use Share or Copy text instead.' });
+        this.setState({ msg: 'Sending…' });
+        window.nivamSend('feedback', { name: s.name.trim(), feedback: this.text() }).then(() => this.setState({ msg: 'Thank you. Your feedback has reached us.' }), () => this.setState({ msg: 'Sorry, that did not send. Please use Share or Copy text instead.' }));
+      },
+      share: () => {
+        if (!this.check()) return;
+        const t = this.text();
+        if (navigator.share) {
+          navigator.share({ title: 'Nivam website feedback from ' + s.name.trim(), text: t }).then(() => this.setState({ msg: 'Thank you. Your feedback has been shared.' }), err => { if (err && err.name !== 'AbortError') this.setState({ msg: 'Sharing didn’t work here. Please use Copy text instead.' }); });
+        } else this.setState({ msg: 'Sharing isn’t available in this browser. Please use Copy text or Download instead.' });
+      },
+      copy: () => {
+        if (!this.check()) return;
+        const t = this.text();
+        const fallback = () => { const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); return ok; };
+        if (!navigator.clipboard && fallback()) { this.setState({ copied: true, msg: 'Copied. Paste it into a WhatsApp message or email to us.' }); setTimeout(() => this.setState({ copied: false }), 2500); return; }
+        const done = () => { this.setState({ copied: true, msg: 'Copied. Paste it into a WhatsApp message or email to us.' }); setTimeout(() => this.setState({ copied: false }), 2500); };
+        if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => this.setState({ msg: 'Couldn’t copy. Please use Download instead.' }));
+        else this.setState({ msg: 'Couldn’t copy. Please use Download instead.' });
+      },
+      email: () => {
+        if (!this.check()) return;
+        const body = this.text();
+        const long = body.length > 1800;
+        window.location.href = 'mailto:nivamhealth@gmail.com?subject=' + encodeURIComponent('Website feedback from ' + s.name.trim()) + '&body=' + encodeURIComponent(long ? body.slice(0, 1800) + '\n\n[Continued in attached file]' : body);
+        if (long) this.setState({ msg: 'Your feedback is long, so please also press Download and attach the file to the email.' });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
