@@ -5,9 +5,213 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<style data-prerender="">
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style data-prerender=""></style>
+<style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<title data-dc-tpl="1" data-prerender="">{{ title }}</title>
+<meta name="description" content="Orthopaedic surgeon at Nivam Ortho, Mumbai." data-dc-tpl="2" data-prerender="">
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet" data-dc-tpl="5" data-prerender="">
+<style data-dc-tpl="6" data-prerender="">
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail" data-dc-tpl="7" data-prerender=""></template>
 </head>
 <body>
-<x-dc>
+<div id="dc-prerender"><div class="sc-host" data-sc-name="surgeon"><div data-dc-tpl="8" style="font-family: &quot;DM Sans&quot;, sans-serif; color: rgb(82, 68, 59); background: rgb(239, 236, 226);">
+
+  <header data-dc-tpl="9" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(20px, 4vw, 56px); background: rgb(239, 236, 226); position: sticky; top: 0px; z-index: 20;">
+    <a data-dc-tpl="10" href="index.html"><img data-dc-tpl="11" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-blue.png" style="height: clamp(34px, 7vw, 48px); width: auto; display: block;"></a>
+    
+      <nav data-dc-tpl="13" aria-label="Main" style="display: flex; align-items: center; gap: 24px; font-size: 14.5px; white-space: nowrap;">
+        <a data-dc-tpl="14" href="index.html#care">Our values</a>
+        <a data-dc-tpl="15" href="our-team.html" style="color: rgb(58, 103, 149);">Our team</a>
+        <div data-dc-tpl="16" style="position: relative;"><a data-dc-tpl="17" aria-haspopup="true" aria-expanded="false" href="treatments.html">Treatments<span data-dc-tpl="18" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="31" style="position: relative;"><a data-dc-tpl="32" aria-haspopup="true" aria-expanded="false" href="index.html#centres">Centres<span data-dc-tpl="33" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="40" style="position: relative;"><a data-dc-tpl="41" aria-haspopup="true" aria-expanded="false" href="international.html">International patients<span data-dc-tpl="42" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <a data-dc-tpl="54" href="research.html">Our research</a>
+        <div data-dc-tpl="55" style="position: relative;"><a data-dc-tpl="56" aria-haspopup="true" aria-expanded="false" href="for-doctors.html">For doctors<span data-dc-tpl="57" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+      </nav>
+      <div data-dc-tpl="65" style="display: flex; align-items: center; gap: 20px;">
+        <span data-dc-tpl="66" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="67" href="tel:+918779234975" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 87792 34975</a><span data-dc-tpl="68" aria-hidden="true" style="font-size: 14.5px; color: rgb(110, 96, 85);">/</span><a data-dc-tpl="69" href="tel:+918356070951" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 83560 70951</a></span>
+        <a data-dc-tpl="70" href="index.html#book" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 12px 22px; border-radius: 100px; font-size: 14.5px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center;">Book a consultation</a>
+      </div>
+    
+    
+  </header>
+
+  
+
+  <section data-dc-tpl="125" style="max-width: 1400px; margin: 0px auto; padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 56px) clamp(56px, 8vw, 104px);">
+    <div data-dc-tpl="126" style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13.5px; color: rgb(110, 96, 85); margin-bottom: 40px;">
+      <a data-dc-tpl="127" href="index.html" style="color: rgb(110, 96, 85);">Home</a><span data-dc-tpl="128">/</span><a data-dc-tpl="129" href="our-team.html" style="color: rgb(110, 96, 85);">Our team</a><span data-dc-tpl="130">/</span><span data-dc-tpl="131" style="color: rgb(82, 68, 59);"><span class="sc-interp">Dr. Nilen Shah</span></span>
+    </div>
+    <div data-dc-tpl="132" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: clamp(32px, 5vw, 72px); align-items: start;">
+      <div data-dc-tpl="133" style="aspect-ratio: 4 / 5; position: relative; overflow: hidden; background: repeating-linear-gradient(135deg, rgb(228, 223, 208) 0px, rgb(228, 223, 208) 9px, rgb(217, 211, 193) 9px, rgb(217, 211, 193) 18px); border-radius: 6px; display: flex; align-items: flex-end; padding: 16px; max-width: 520px;">
+        <span data-dc-tpl="134" style="font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: rgb(122, 108, 94); background: rgb(251, 250, 246); padding: 5px 8px;">portrait</span>
+        <img data-dc-tpl="136" alt="Dr. Nilen Shah" src="assets/surgeons/nilen-shah.webp" style="position: absolute; left: 0%; top: -2.16%; width: 114.16%; height: auto; max-width: none; display: block;">
+      </div>
+      <div data-dc-tpl="137" style="display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px);">
+        <div data-dc-tpl="138">
+          <h1 data-dc-tpl="139" style="font-family: Marcellus, serif; font-size: clamp(34px, 5vw, 58px); line-height: 1.08; margin: 0px 0px 16px; color: rgb(62, 51, 44);"><span class="sc-interp">Dr. Nilen Shah</span></h1>
+          <div data-dc-tpl="140" style="display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 26px;">
+            
+              <a data-dc-tpl="142" href="our-team.html#spec=Joint%20replacement" style="font-size: 13.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(58, 103, 149); text-decoration: underline rgba(58, 103, 149, 0.35); text-underline-offset: 4px;"><span class="sc-interp">Joint replacement</span></a>
+            
+          </div>
+          <p data-dc-tpl="143" style="font-family: Marcellus, serif; font-size: clamp(19px, 1.9vw, 23px); line-height: 1.45; margin: 0px; color: rgb(58, 103, 149); max-width: 30em; text-wrap: pretty;"><span class="sc-interp">Pioneer of the subvastus approach to knee replacement in India and the surgeon who developed the STARR Knee™, Dr Shah has been in orthopaedic practice for 35 years and was among the earliest surgeons in India to practise joint replacement.</span></p>
+        </div>
+        <div data-dc-tpl="144" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 28px;">
+          <h2 data-dc-tpl="145" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); font-weight: 400; margin: 0px 0px 14px;">Training and qualifications</h2>
+          <div data-dc-tpl="146" style="display: flex; flex-direction: column; max-width: 36em;">
+            
+              <div data-dc-tpl="148" style="display: flex; flex-direction: column; gap: 3px; padding: 12px 0px; border-bottom: 1px solid rgb(230, 225, 210);">
+                <span data-dc-tpl="149" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">Knee Fellowship</span></span>
+                <span data-dc-tpl="150" style="font-size: 15px; line-height: 1.5; color: rgb(110, 96, 85);"><span class="sc-interp">Bristol, UK, 1997</span></span>
+              </div>
+            
+              <div data-dc-tpl="148" style="display: flex; flex-direction: column; gap: 3px; padding: 12px 0px; border-bottom: 1px solid rgb(230, 225, 210);">
+                <span data-dc-tpl="149" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">MCh Orth</span></span>
+                <span data-dc-tpl="150" style="font-size: 15px; line-height: 1.5; color: rgb(110, 96, 85);"><span class="sc-interp">1996</span></span>
+              </div>
+            
+              <div data-dc-tpl="148" style="display: flex; flex-direction: column; gap: 3px; padding: 12px 0px; border-bottom: 1px solid rgb(230, 225, 210);">
+                <span data-dc-tpl="149" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">MS Orth</span></span>
+                <span data-dc-tpl="150" style="font-size: 15px; line-height: 1.5; color: rgb(110, 96, 85);"><span class="sc-interp">1991, Gold Medal</span></span>
+              </div>
+            
+          </div>
+        </div>
+        <div data-dc-tpl="151" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 28px;">
+          <h2 data-dc-tpl="152" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); font-weight: 400; margin: 0px 0px 14px;">About</h2>
+          <div data-dc-tpl="153" style="display: flex; flex-direction: column; gap: 16px; max-width: 36em;">
+            
+              <p data-dc-tpl="155" style="font-size: 16.5px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); text-wrap: pretty;"><span class="sc-interp">Dr Shah specialises in hip and knee replacement. He has devised original techniques to tackle different types of knee pathology, which are widely acclaimed, and has worked to reduce the pain associated with surgery, allowing earlier mobilisation and a shorter hospital stay.</span></p>
+            
+              <p data-dc-tpl="155" style="font-size: 16.5px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); text-wrap: pretty;"><span class="sc-interp">He has several international and national publications on the key aspects of knee replacement: the subvastus approach in obese, stiff and valgus knees and in revision surgery, reducing blood loss, including with tranexamic acid, cruciate-retaining knees in gross deformities, adductor and femoral catheters for pain relief, morbidity after knee replacement, and partial versus total knee replacement. His surgical videos on recognised surgeon-training sites have a wide following.</span></p>
+            
+              <p data-dc-tpl="155" style="font-size: 16.5px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); text-wrap: pretty;"><span class="sc-interp">National and international faculty at joint replacement conferences, he is often asked to demonstrate surgery, is the main organiser of the TTJR conference and has mentored over 150 joint replacement surgeons.</span></p>
+            
+              <p data-dc-tpl="155" style="font-size: 16.5px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); text-wrap: pretty;"><span class="sc-interp">He remains an empathetic, approachable doctor who treats every patient as one of his own family.</span></p>
+            
+          </div>
+        </div>
+        <div data-dc-tpl="156" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 28px;">
+          <h2 data-dc-tpl="157" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); font-weight: 400; margin: 0px 0px 16px;">Treats</h2>
+          <div data-dc-tpl="158" style="display: flex; flex-wrap: wrap; gap: 8px;">
+            
+              <a data-dc-tpl="160" href="knee-replacement.html" style="border: 1px solid rgb(205, 183, 163); padding: 10px 18px; border-radius: 100px; font-size: 14.5px; min-height: 44px; display: inline-flex; align-items: center;"><span class="sc-interp">Knee replacement</span></a>
+            
+              <a data-dc-tpl="160" href="partial-knee-replacement.html" style="border: 1px solid rgb(205, 183, 163); padding: 10px 18px; border-radius: 100px; font-size: 14.5px; min-height: 44px; display: inline-flex; align-items: center;"><span class="sc-interp">Partial knee replacement</span></a>
+            
+              <a data-dc-tpl="160" href="hip-replacement.html" style="border: 1px solid rgb(205, 183, 163); padding: 10px 18px; border-radius: 100px; font-size: 14.5px; min-height: 44px; display: inline-flex; align-items: center;"><span class="sc-interp">Hip replacement</span></a>
+            
+          </div>
+        </div>
+        <div data-dc-tpl="161" style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a data-dc-tpl="162" href="index.html#book" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Book with <span class="sc-interp">Dr. Shah</span></a>
+          <span data-dc-tpl="163" style="display: inline-flex; flex-wrap: wrap; gap: 12px;"><a data-dc-tpl="164" href="tel:+918779234975" style="border: 1px solid rgb(205, 183, 163); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">+91 87792 34975</a><a data-dc-tpl="165" href="tel:+918356070951" style="border: 1px solid rgb(205, 183, 163); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">+91 83560 70951</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav data-dc-tpl="166" aria-label="Other surgeons" style="max-width: 1400px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px) clamp(48px, 6vw, 72px);">
+    <div data-dc-tpl="167" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 24px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 15.5px;">
+      <a data-dc-tpl="168" href="surgeon.html?s=sameer-desai">← <span class="sc-interp">Dr. Sameer Desai</span></a>
+      <a data-dc-tpl="169" href="our-team.html" style="color: rgb(110, 96, 85);">All surgeons</a>
+      <a data-dc-tpl="170" href="surgeon.html?s=manan-shah"><span class="sc-interp">Dr. Manan Shah</span> →</a>
+    </div>
+  </nav>
+
+  <footer data-dc-tpl="171" style="background: rgb(239, 236, 226); padding: clamp(48px, 7vw, 72px) clamp(20px, 4vw, 56px) 44px; border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="172" style="max-width: 1400px; margin: 0px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 48px; padding-bottom: 44px;">
+      <div data-dc-tpl="173">
+        <img data-dc-tpl="174" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-ink.png" style="height: 38px; width: auto; display: block; margin-bottom: 20px;">
+        <p data-dc-tpl="175" style="font-size: 15px; line-height: 1.6; margin: 0px; max-width: 24em; color: rgb(94, 80, 68);">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div data-dc-tpl="176" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="177" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Treatments</div>
+        <a data-dc-tpl="178" href="knee-replacement.html">Knee arthritis</a>
+        <a data-dc-tpl="179" href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a data-dc-tpl="180" href="hip-replacement.html">Hip arthritis</a>
+        <a data-dc-tpl="181" href="back-pain.html">Back pain</a>
+        <a data-dc-tpl="182" href="sports-injuries.html">Sports injuries</a>
+        <a data-dc-tpl="183" href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div data-dc-tpl="184" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="185" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Nivam</div>
+        <a data-dc-tpl="186" href="index.html#care">Our values</a>
+        <a data-dc-tpl="187" href="our-team.html">Our team</a>
+        <a data-dc-tpl="188" href="index.html#centres">Our centres</a>
+        <a data-dc-tpl="189" href="patient-stories.html">Patient stories</a>
+        <a data-dc-tpl="190" href="international.html">International patients</a>
+        <a data-dc-tpl="191" href="research.html">Our research</a>
+      </div>
+      <div data-dc-tpl="192" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="193" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Professionals</div>
+        <a data-dc-tpl="194" href="for-doctors.html#refer">Refer a patient</a>
+        <a data-dc-tpl="195" href="for-doctors.html#fellowship">Fellowship</a>
+        <a data-dc-tpl="196" href="for-doctors.html#join">Careers</a>
+        <a data-dc-tpl="197" href="privacy.html">Privacy notice</a>
+      </div>
+    </div>
+    <div data-dc-tpl="198" style="max-width: 1400px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13.5px; color: rgb(110, 96, 85); border-top: 1px solid rgb(220, 214, 198); padding-top: 24px;">
+      <span data-dc-tpl="199">© 2026 Nivam Health LLP</span>
+      <span data-dc-tpl="200"><a data-dc-tpl="201" href="privacy.html" style="color: rgb(110, 96, 85);">Privacy notice</a> · <a data-dc-tpl="202" href="terms.html" style="color: rgb(110, 96, 85);">Terms</a></span>
+    </div>
+  </footer></div></div></div>
+<template id="dc-src"><x-dc>
 <helmet>
 <title>{{ title }}</title>
 <meta name="description" content="Orthopaedic surgeon at Nivam Ortho, Mumbai.">
@@ -164,7 +368,10 @@
     </div>
   </footer>
 </div>
-</x-dc>
+</x-dc></template>
+<script id="dc-prerender-swap">(function(){var t=document.getElementById('dc-src');if(t){document.body.appendChild(document.importNode(t.content,true));t.remove();}
+var done=false;function swap(){if(done)return;var r=document.getElementById('dc-root');if(r&&r.childElementCount){done=true;var p=document.getElementById('dc-prerender');if(p)p.remove();document.querySelectorAll('[data-prerender]').forEach(function(e){e.remove()});mo.disconnect();}}
+var mo=new MutationObserver(swap);mo.observe(document.documentElement,{childList:true,subtree:true});})();</script>
 <script type="text/x-dc" data-dc-script data-props="{&quot;surgeon&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Dr. Nilen Shah&quot;,&quot;Dr. Manan Shah&quot;,&quot;Dr. Vinod Vaishnav&quot;,&quot;Dr. Y.S. Grewal&quot;,&quot;Dr. Bipin Khedkar&quot;,&quot;Dr. Sameer Desai&quot;,&quot;Dr. Prasad Bhagunde&quot;,&quot;Dr. Ankit Marfatia&quot;,&quot;Dr. Siddharth Shah&quot;,&quot;Dr. Rakesh Dhake&quot;],&quot;default&quot;:&quot;Dr. Nilen Shah&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
 class Component extends DCLogic {
   CROP = {'ankit-marfatia':[0.315,0.46,0.49],'bipin-khedkar':[0.33,0.487,0.49],'manan-shah':[0.36,0.51,0.46],'nilen-shah':[0.264,0.41,0.40],'prasad-bhagunde':[0.367,0.487,0.5],'rakesh-dhake':[0.256,0.385,0.5],'sameer-desai':[0.32,0.46,0.49],'vinod-vaishnav':[0.367,0.487,0.5],'y-s-grewal':[0.38,0.51,0.46],'siddharth-shah':[0.39,0.506,0.5]};

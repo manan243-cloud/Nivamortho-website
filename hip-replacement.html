@@ -5,9 +5,642 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<style data-prerender="">
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style data-prerender=""></style>
+<style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<title data-dc-tpl="1" data-prerender="">Hip Replacement in Mumbai | Robotic, Muscle-Sparing | Nivam Ortho</title>
+<meta name="description" content="Robotic, muscle-sparing hip replacement planned to your anatomy, with limb length measured rather than estimated. Primary and revision surgery in Mumbai." data-dc-tpl="2" data-prerender="">
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet" data-dc-tpl="5" data-prerender="">
+<style data-dc-tpl="6" data-prerender="">
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  img { max-width: 100%; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail" data-dc-tpl="7" data-prerender=""></template>
+<script src="nivam-forms.js" data-dc-tpl="8" data-prerender=""></script>
+<script type="application/ld+json" id="nivam-schema-hip" data-prerender="">[
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalProcedure",
+    "@id": "https://nivamortho.com/hip-replacement#procedure",
+    "name": "Hip replacement (total hip arthroplasty)",
+    "url": "https://nivamortho.com/hip-replacement",
+    "procedureType": {
+      "@type": "MedicalProcedureType",
+      "name": "Surgical procedure"
+    },
+    "bodyLocation": "Hip",
+    "howPerformed": "Muscle-sparing approach with digital pre-operative planning of implant size, offset and limb length, confirmed intra-operatively against a fixed reference.",
+    "preparation": "Clinic consultation, calibrated pelvic and hip radiographs, spinal assessment to exclude referred pain, pre-anaesthetic review and a written cost estimate before admission.",
+    "followup": "Same-day mobilisation, discharge usually the day after surgery, and a structured physiotherapy programme over twelve weeks.",
+    "status": "https://schema.org/ActiveActionStatus",
+    "provider": {
+      "@type": "MedicalOrganization",
+      "@id": "https://nivamortho.com/#organization",
+      "name": "Nivam Ortho",
+      "url": "https://nivamortho.com/",
+      "medicalSpecialty": "Orthopedic",
+      "telephone": "+91-87792-34975",
+      "areaServed": {
+        "@type": "City",
+        "name": "Mumbai"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://nivamortho.com/hip-replacement#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are your hip replacements robotic?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not yet, and we would rather say so. We run two robotic platforms for knees, and MAKO 4 — the system that extends robotic assistance to hips and partial knees — arrives in 2027. Until then, your hip will be templated digitally and executed by hand, which is the standard of care in good units worldwide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will one leg end up longer than the other?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is the risk patients are least often warned about, and it is why we plan leg length before surgery and check it twice during it. Small differences of a few millimetres are normal and unnoticeable. Anything larger we regard as a failure of preparation rather than bad luck, and the figure we achieved goes in your notes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long will it last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most modern hips are still working well beyond twenty years, and in patients over sixty-five the majority last a lifetime. If you are in your forties, expect an honest conversation about the possibility of a revision later and how we would plan for it now."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I sit cross-legged, or squat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually yes with a muscle-sparing hip, and it matters to most of our patients, so we plan for it. There are positions we ask you to avoid in the first six weeks while the soft tissues heal. We will be specific about which, rather than handing you a generic list."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Both hips at once?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Possible, and sometimes the better option when both are equally bad — one admission, one recovery. It depends on your heart, lungs, weight and how much help you will have at home. We will not do it simply because it is convenient."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What about hip resurfacing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It has a narrow set of patients it genuinely suits, mostly younger men with good bone and no dysplasia, and it is unforgiving of technical error. We would rather discuss it honestly in clinic than advertise it, and we will tell you if you are not a candidate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How soon can I fly home if I have travelled for this?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Domestic flights are usually fine from around day ten, and long-haul we prefer at two weeks or later, in compression stockings with an aisle seat. Plan on sixteen to twenty-one days in Mumbai if you are coming from overseas. There is a full stay plan on our international page."
+        }
+      }
+    ]
+  }
+]</script>
 </head>
 <body>
-<x-dc>
+<div id="dc-prerender"><div class="sc-host" data-sc-name="hip-replacement"><div data-dc-tpl="9" style="font-family: &quot;DM Sans&quot;, sans-serif; color: rgb(82, 68, 59); background: rgb(239, 236, 226);">
+
+  <header data-dc-tpl="10" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(20px, 4vw, 56px); background: rgb(239, 236, 226); position: sticky; top: 0px; z-index: 20;">
+    <a data-dc-tpl="11" href="index.html"><img data-dc-tpl="12" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-blue.png" style="height: clamp(34px, 7vw, 48px); width: auto; display: block;"></a>
+    
+      <nav data-dc-tpl="14" aria-label="Main" style="display: flex; align-items: center; gap: 24px; font-size: 14.5px; white-space: nowrap;">
+        <a data-dc-tpl="15" href="index.html#care">Our values</a>
+        <a data-dc-tpl="16" href="our-team.html">Our team</a>
+        <div data-dc-tpl="17" style="position: relative;"><a data-dc-tpl="18" aria-haspopup="true" aria-expanded="false" href="treatments.html" style="color: rgb(58, 103, 149);">Treatments<span data-dc-tpl="19" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="32" style="position: relative;"><a data-dc-tpl="33" aria-haspopup="true" aria-expanded="false" href="index.html#centres">Centres<span data-dc-tpl="34" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="41" style="position: relative;"><a data-dc-tpl="42" aria-haspopup="true" aria-expanded="false" href="international.html">International patients<span data-dc-tpl="43" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <a data-dc-tpl="55" href="research.html">Our research</a>
+        <div data-dc-tpl="56" style="position: relative;"><a data-dc-tpl="57" aria-haspopup="true" aria-expanded="false" href="for-doctors.html">For doctors<span data-dc-tpl="58" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+      </nav>
+      <div data-dc-tpl="66" style="display: flex; align-items: center; gap: 20px;">
+        <span data-dc-tpl="67" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="68" href="tel:+918779234975" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 87792 34975</a><span data-dc-tpl="69" aria-hidden="true" style="font-size: 14.5px; color: rgb(110, 96, 85);">/</span><a data-dc-tpl="70" href="tel:+918356070951" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 83560 70951</a></span>
+        <a data-dc-tpl="71" href="#book" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 12px 22px; border-radius: 100px; font-size: 14.5px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center;">Book a consultation</a>
+      </div>
+    
+    
+  </header>
+
+  
+
+  <section data-dc-tpl="126" style="max-width: 1560px; margin: 0px auto; padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 56px) 0px;">
+    <div data-dc-tpl="127" style="display: flex; gap: 10px; align-items: center; font-size: 13.5px; color: rgb(110, 96, 85); margin-bottom: 40px;">
+      <a data-dc-tpl="128" href="index.html" style="color: rgb(110, 96, 85);">Home</a><span data-dc-tpl="129">/</span><a data-dc-tpl="130" href="treatments.html" style="color: rgb(110, 96, 85);">Treatments</a><span data-dc-tpl="131">/</span><span data-dc-tpl="132" style="color: rgb(82, 68, 59);">Hip replacement</span>
+    </div>
+    <div data-dc-tpl="133" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(38px, 5vw, 80px); align-items: center; padding-bottom: 88px;">
+      <div data-dc-tpl="134">
+        <p data-dc-tpl="135" style="font-size: 12.5px; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px 0px 30px;">Hip replacement</p>
+        <h1 data-dc-tpl="136" style="font-family: Marcellus, serif; font-size: clamp(32px, 5.4vw, 62px); line-height: 1.08; margin: 0px 0px 26px; color: rgb(62, 51, 44); text-wrap: pretty;">Standing the same evening.</h1>
+        <p data-dc-tpl="137" style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.62; max-width: 32em; margin: 0px 0px 36px; color: rgb(94, 80, 68); text-wrap: pretty;">Muscle-sparing surgery, planned against your own anatomy, limb length measured rather than estimated, and a recovery protocol built around early movement.</p>
+        <div data-dc-tpl="138" style="display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 22px;">
+          <a data-dc-tpl="139" href="#book" style="background: rgb(176, 58, 24); color: rgb(255, 255, 255); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Book a consultation</a>
+          <a data-dc-tpl="140" href="#robotic" style="border: 1px solid rgb(205, 183, 163); color: rgb(82, 68, 59); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Our robotic programme</a>
+        </div>
+        <p data-dc-tpl="141" style="font-size: 14.5px; color: rgb(110, 96, 85); margin: 0px;">Not sure it is time yet? Start with <a data-dc-tpl="142" href="#do-i-need-this" style="color: rgb(58, 103, 149);">this section</a>.</p>
+      </div>
+      <img data-dc-tpl="143" alt="Woman standing and sharing a high five with her daughter at home" width="1376" height="768" src="assets/hip-hero.webp" style="display: block; width: 100%; height: auto; aspect-ratio: 1376 / 768; object-fit: cover; border-radius: 6px;">
+    </div>
+  </section>
+
+  <nav data-dc-tpl="144" style="background: rgb(251, 250, 246); border-top: 1px solid rgb(220, 214, 198); border-bottom: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="145" style="max-width: 1560px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px); display: flex; gap: 12px 30px; flex-wrap: wrap; font-size: 14.5px;">
+      
+        <a data-dc-tpl="147" href="#do-i-need-this" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Is it your hip?</span></a>
+      
+        <a data-dc-tpl="147" href="#how-we-do-it" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">How we operate</span></a>
+      
+        <a data-dc-tpl="147" href="#robotic" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Robotic programme</span></a>
+      
+        <a data-dc-tpl="147" href="#recovery" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Recovery</span></a>
+      
+        <a data-dc-tpl="147" href="#cost" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Cost &amp; insurance</span></a>
+      
+        <a data-dc-tpl="147" href="#faq" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Questions</span></a>
+      
+    </div>
+  </nav>
+
+  <section data-dc-tpl="148" id="do-i-need-this" style="max-width: 1560px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px);">
+    <div data-dc-tpl="149" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px);">
+      <div data-dc-tpl="150">
+        <h2 data-dc-tpl="151" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px 0px 18px; color: rgb(62, 51, 44);">Is it your hip at all?</h2>
+        <p data-dc-tpl="152" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px 0px 20px; color: rgb(94, 80, 68);">A surprising amount of what walks into clinic as hip pain is coming from the spine. Getting that distinction right before anyone operates is the single most useful thing we do at the first appointment.</p>
+        <p data-dc-tpl="153" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);">True hip arthritis is felt in the groin, often referred to the front of the thigh or the knee, and it is worse when you put weight through it. Pain down the back of the leg, or into the buttock, is usually not the joint.</p>
+      </div>
+      <div data-dc-tpl="154">
+        <div data-dc-tpl="155" style="background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(28px, 3vw, 40px); margin-bottom: 28px;">
+          <h3 data-dc-tpl="156" style="font-family: Marcellus, serif; font-size: 25px; margin: 0px 0px 20px; color: rgb(62, 51, 44);">Replacement is usually worth discussing when</h3>
+          <div data-dc-tpl="157" style="display: flex; flex-direction: column; gap: 15px;">
+            
+              <div data-dc-tpl="159" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="160" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                <p data-dc-tpl="161" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Groin pain that wakes you at night, or that is there before you have got out of bed</span></p>
+              </div>
+            
+              <div data-dc-tpl="159" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="160" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                <p data-dc-tpl="161" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">You have stopped putting on your own socks and shoes on that side</span></p>
+              </div>
+            
+              <div data-dc-tpl="159" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="160" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                <p data-dc-tpl="161" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Walking distance has shrunk to something you now plan your day around</span></p>
+              </div>
+            
+              <div data-dc-tpl="159" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="160" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                <p data-dc-tpl="161" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Painkillers have become daily rather than occasional</span></p>
+              </div>
+            
+              <div data-dc-tpl="159" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="160" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                <p data-dc-tpl="161" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">An X-ray shows the joint space has gone, and it matches where you feel it</span></p>
+              </div>
+            
+          </div>
+        </div>
+        <div data-dc-tpl="162" style="border: 1px solid rgb(220, 214, 198); border-radius: 6px; padding: clamp(28px, 3vw, 40px);">
+          <h3 data-dc-tpl="163" style="font-family: Marcellus, serif; font-size: 25px; margin: 0px 0px 20px; color: rgb(62, 51, 44);">And it is usually too early when</h3>
+          <div data-dc-tpl="164" style="display: flex; flex-direction: column; gap: 15px;">
+            
+              <div data-dc-tpl="166" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="167" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+                <p data-dc-tpl="168" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Pain is intermittent, and good weeks still outnumber bad ones</span></p>
+              </div>
+            
+              <div data-dc-tpl="166" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="167" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+                <p data-dc-tpl="168" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">You have not yet had a proper course of physiotherapy and strengthening</span></p>
+              </div>
+            
+              <div data-dc-tpl="166" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="167" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+                <p data-dc-tpl="168" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">The pain is in your buttock or down the back of the leg — that is usually the spine</span></p>
+              </div>
+            
+              <div data-dc-tpl="166" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                <span data-dc-tpl="167" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+                <p data-dc-tpl="168" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">The X-ray looks worse than you feel. We treat the person, not the film</span></p>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="169" id="how-we-do-it" style="background: rgb(251, 250, 246);">
+    <div data-dc-tpl="170" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="171" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 64px;">
+        <h2 data-dc-tpl="172" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">What we hold to on every hip</h2>
+        <p data-dc-tpl="173" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); max-width: 40em;">A hip replacement is a reliable operation. What separates a good result from an excellent one is how much of it was decided before the first incision.</p>
+      </div>
+      <div data-dc-tpl="174" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 288px), 1fr)); gap: clamp(24px, 2.6vw, 36px);">
+        
+          <div data-dc-tpl="176">
+            <span data-dc-tpl="177" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(58, 103, 149);"><span class="sc-interp">Every hip</span></span>
+            <h3 data-dc-tpl="178" style="font-family: Marcellus, serif; font-size: 25px; line-height: 1.2; margin: 12px 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Muscle-sparing approach</span></h3>
+            <p data-dc-tpl="179" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">We work between the muscle planes rather than detaching and repairing them. The abductors that hold you level when you walk are left alone, which is why the limp settles quickly.</span></p>
+          </div>
+        
+          <div data-dc-tpl="176">
+            <span data-dc-tpl="177" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(58, 103, 149);"><span class="sc-interp">Every hip</span></span>
+            <h3 data-dc-tpl="178" style="font-family: Marcellus, serif; font-size: 25px; line-height: 1.2; margin: 12px 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Planned before the day</span></h3>
+            <p data-dc-tpl="179" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Implant size, offset and neck length are planned on calibrated imaging days before surgery, against your own anatomy. Nothing important is worked out for the first time while you are asleep.</span></p>
+          </div>
+        
+          <div data-dc-tpl="176">
+            <span data-dc-tpl="177" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(58, 103, 149);"><span class="sc-interp">Every hip</span></span>
+            <h3 data-dc-tpl="178" style="font-family: Marcellus, serif; font-size: 25px; line-height: 1.2; margin: 12px 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Limb-length accuracy</span></h3>
+            <p data-dc-tpl="179" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Planned before the day against a documented starting point, then confirmed against a fixed reference before the final implant goes in. The figure achieved goes in your operative note.</span></p>
+          </div>
+        
+          <div data-dc-tpl="176">
+            <span data-dc-tpl="177" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(58, 103, 149);"><span class="sc-interp">Every hip</span></span>
+            <h3 data-dc-tpl="178" style="font-family: Marcellus, serif; font-size: 25px; line-height: 1.2; margin: 12px 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Early recovery</span></h3>
+            <p data-dc-tpl="179" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Anaesthesia, pain relief and physiotherapy are planned together around early movement. Most patients are on their feet the same evening and home on the second or third day.</span></p>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="180" id="robotic" style="background: rgb(62, 110, 158);">
+    <div data-dc-tpl="181" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px); color: rgb(255, 255, 255);">
+      <div data-dc-tpl="182" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 56px;">
+        <div data-dc-tpl="183">
+          <span data-dc-tpl="184" style="font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(255, 255, 255);">Our robotic programme</span>
+          <h2 data-dc-tpl="185" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 16px 0px 0px;">What robotic assistance changes, and what it does not</h2>
+        </div>
+        <p data-dc-tpl="186" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; max-width: 40em;">We already run two robotic platforms for knee replacement. MAKO 4 is the one that extends robotic assistance to hips and to partial knees. It arrives in 2027.</p>
+      </div>
+      <div data-dc-tpl="187" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1px; background: rgba(255, 255, 255, 0.35); border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 6px; overflow: hidden;">
+        <div data-dc-tpl="188" style="background: rgb(62, 110, 158); padding: clamp(26px, 2.6vw, 36px);">
+          <span data-dc-tpl="189" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255, 255, 255);">Today</span>
+          <h3 data-dc-tpl="190" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 14px 0px 12px;">Digitally templated, manually executed</h3>
+          <p data-dc-tpl="191" style="font-size: 15.5px; line-height: 1.62; margin: 0px;">Your implant size, offset and leg length are planned on calibrated imaging before the day, and checked against fixed bony landmarks during the operation. This is the standard of care in good units worldwide and it is what we do now.</p>
+        </div>
+        <div data-dc-tpl="192" style="background: rgb(62, 110, 158); padding: clamp(26px, 2.6vw, 36px);">
+          <span data-dc-tpl="193" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255, 255, 255);">From 2027</span>
+          <h3 data-dc-tpl="194" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 14px 0px 12px;">Planned on your CT, held by the arm</h3>
+          <p data-dc-tpl="195" style="font-size: 15.5px; line-height: 1.62; margin: 0px;">A three-dimensional plan from your own CT scan, and haptic boundaries the robotic arm will not let the surgeon cross. Cup position and leg length stop depending on the surgeon's eye at that moment.</p>
+        </div>
+        <div data-dc-tpl="196" style="background: rgb(62, 110, 158); padding: clamp(26px, 2.6vw, 36px);">
+          <span data-dc-tpl="197" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255, 255, 255);">What it does not change</span>
+          <h3 data-dc-tpl="198" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 14px 0px 12px;">Who decides, and who operates</h3>
+          <p data-dc-tpl="199" style="font-size: 15.5px; line-height: 1.62; margin: 0px;">The robot holds a plan. It does not make one, and it does not choose whether you need surgery. A machine has never improved a decision, and no platform makes an unnecessary operation worthwhile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="200" id="recovery" style="background: rgb(251, 250, 246);">
+    <div data-dc-tpl="201" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="202" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 60px;">
+        <h2 data-dc-tpl="203" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">What the first three months look like</h2>
+        <p data-dc-tpl="204" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); max-width: 40em;">Hips recover faster than knees and hurt less, which surprises most patients. The limiting factor is usually confidence rather than pain.</p>
+      </div>
+      <div data-dc-tpl="205" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: clamp(24px, 2.4vw, 32px);">
+        
+          <div data-dc-tpl="207" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 22px;">
+            <span data-dc-tpl="208" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(110, 96, 85);"><span class="sc-interp">Day 0</span></span>
+            <h3 data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 22px; line-height: 1.22; margin: 12px 0px 10px; color: rgb(62, 51, 44);"><span class="sc-interp">You stand</span></h3>
+            <p data-dc-tpl="210" style="font-size: 15.5px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Surgery takes about an hour. Most patients are on their feet the same evening and walk a few steps with a walker.</span></p>
+            
+          </div>
+        
+          <div data-dc-tpl="207" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 22px;">
+            <span data-dc-tpl="208" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(110, 96, 85);"><span class="sc-interp">Day 1</span></span>
+            <h3 data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 22px; line-height: 1.22; margin: 12px 0px 10px; color: rgb(62, 51, 44);"><span class="sc-interp">You go home</span></h3>
+            <p data-dc-tpl="210" style="font-size: 15.5px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Walking with a stick, stairs with support, and discharge usually the day after surgery.</span></p>
+            
+              <img data-dc-tpl="212" alt="Nivam Recovery Hero giving a thumbs up" width="900" height="900" src="assets/nivam-recovery-hero.webp" style="display: block; width: 120px; height: 120px; margin: 18px 0px 0px;">
+            
+          </div>
+        
+          <div data-dc-tpl="207" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 22px;">
+            <span data-dc-tpl="208" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(110, 96, 85);"><span class="sc-interp">Weeks 1–3</span></span>
+            <h3 data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 22px; line-height: 1.22; margin: 12px 0px 10px; color: rgb(62, 51, 44);"><span class="sc-interp">Confidence returns</span></h3>
+            <p data-dc-tpl="210" style="font-size: 15.5px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Less painful than patients expect. The work is in trusting the leg again and in not overdoing it in the first fortnight.</span></p>
+            
+          </div>
+        
+          <div data-dc-tpl="207" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 22px;">
+            <span data-dc-tpl="208" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(110, 96, 85);"><span class="sc-interp">Weeks 3–6</span></span>
+            <h3 data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 22px; line-height: 1.22; margin: 12px 0px 10px; color: rgb(62, 51, 44);"><span class="sc-interp">Sticks go, driving returns</span></h3>
+            <p data-dc-tpl="210" style="font-size: 15.5px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Most patients drive between weeks three and six, and are walking unaided around the house well before that.</span></p>
+            
+          </div>
+        
+          <div data-dc-tpl="207" style="border-top: 1px solid rgb(220, 214, 198); padding-top: 22px;">
+            <span data-dc-tpl="208" style="font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(110, 96, 85);"><span class="sc-interp">Weeks 6–12</span></span>
+            <h3 data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 22px; line-height: 1.22; margin: 12px 0px 10px; color: rgb(62, 51, 44);"><span class="sc-interp">Back to what you stopped doing</span></h3>
+            <p data-dc-tpl="210" style="font-size: 15.5px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Swimming, cycling, golf and long walks return in this window. Running and impact sport we discuss individually.</span></p>
+            
+          </div>
+        
+      </div>
+      <p data-dc-tpl="213" style="font-size: 15px; line-height: 1.6; margin: 32px 0px 0px; color: rgb(110, 96, 85); max-width: 44em;">Coming from out of town? <a data-dc-tpl="214" href="international.html#stay" style="color: rgb(58, 103, 149);">How long you will need to be in Mumbai →</a></p>
+    </div>
+  </section>
+
+  <section data-dc-tpl="215" id="who" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+    <div data-dc-tpl="216" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 52px;">
+      <h2 data-dc-tpl="217" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">Hips we see a great deal of</h2>
+      <p data-dc-tpl="218" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); max-width: 40em;">Not every hip that needs replacing belongs to someone in their seventies. Three groups make up a large share of our list, and each needs a different conversation.</p>
+    </div>
+    <div data-dc-tpl="219" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: clamp(24px, 2.6vw, 36px);">
+      
+        <div data-dc-tpl="221" style="border: 1px solid rgb(220, 214, 198); border-radius: 6px; padding: clamp(26px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 12px;">
+          <h3 data-dc-tpl="222" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Younger, active hips</span></h3>
+          <p data-dc-tpl="223" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Patients in their forties and fifties, often with hip dysplasia or impingement behind the arthritis. The conversation is about bearing choice, activity afterwards and how many decades the implant has to last — not about whether you are too young.</span></p>
+        </div>
+      
+        <div data-dc-tpl="221" style="border: 1px solid rgb(220, 214, 198); border-radius: 6px; padding: clamp(26px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 12px;">
+          <h3 data-dc-tpl="222" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Avascular necrosis</span></h3>
+          <p data-dc-tpl="223" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">We see a great deal of it, and often late. Caught early there are options short of replacement; once the head has collapsed, replacement is reliable and there is nothing to gain from waiting. Steroid and alcohol history matters here and we will ask.</span></p>
+        </div>
+      
+        <div data-dc-tpl="221" style="border: 1px solid rgb(220, 214, 198); border-radius: 6px; padding: clamp(26px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 12px;">
+          <h3 data-dc-tpl="222" style="font-family: Marcellus, serif; font-size: 23px; line-height: 1.22; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Fractured neck of femur</span></h3>
+          <p data-dc-tpl="223" style="font-size: 16px; line-height: 1.62; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">An urgent operation, and the evidence is unambiguous that doing it within forty-eight hours saves lives. Both centres take these on the same day, and in a fit patient a replacement rather than a partial gives a far better hip to walk on.</span></p>
+        </div>
+      
+    </div>
+  </section>
+
+  
+    <section data-dc-tpl="225" id="cost" style="max-width: 1560px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px) clamp(56px, 8vw, 104px);">
+      <div data-dc-tpl="226" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px);">
+        <div data-dc-tpl="227">
+          <h2 data-dc-tpl="228" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px 0px 18px; color: rgb(62, 51, 44);">What it will cost</h2>
+          <p data-dc-tpl="229" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px 0px 26px; color: rgb(94, 80, 68);">Cashless with every major insurer, and with the corporate health schemes we are empanelled with. We file your pre-authorisation and give you a written estimate before you are admitted.</p>
+          <a data-dc-tpl="230" href="#book" style="font-size: 15.5px; color: rgb(58, 103, 149);">Request an estimate →</a>
+        </div>
+        <div data-dc-tpl="231" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: clamp(28px, 3vw, 40px) clamp(28px, 3vw, 48px); align-content: start;">
+          
+            <div data-dc-tpl="233" style="border-top: 1px solid rgb(205, 183, 163); padding-top: 20px;">
+              <h4 data-dc-tpl="234" style="font-family: Marcellus, serif; font-size: 20px; margin: 0px 0px 8px; color: rgb(62, 51, 44);"><span class="sc-interp">Cashless</span></h4>
+              <p data-dc-tpl="235" style="font-size: 15.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Empanelled with all major Indian insurers and TPAs. We file and chase the pre-authorisation.</span></p>
+            </div>
+          
+            <div data-dc-tpl="233" style="border-top: 1px solid rgb(205, 183, 163); padding-top: 20px;">
+              <h4 data-dc-tpl="234" style="font-family: Marcellus, serif; font-size: 20px; margin: 0px 0px 8px; color: rgb(62, 51, 44);"><span class="sc-interp">In writing, first visit</span></h4>
+              <p data-dc-tpl="235" style="font-size: 15.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">An itemised estimate at the end of your first consultation, not after admission.</span></p>
+            </div>
+          
+            <div data-dc-tpl="233" style="border-top: 1px solid rgb(205, 183, 163); padding-top: 20px;">
+              <h4 data-dc-tpl="234" style="font-family: Marcellus, serif; font-size: 20px; margin: 0px 0px 8px; color: rgb(62, 51, 44);"><span class="sc-interp">Implant choice explained</span></h4>
+              <p data-dc-tpl="235" style="font-size: 15.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Where a costlier bearing is genuinely better for you we will say so, and where it is not we will say that too.</span></p>
+            </div>
+          
+            <div data-dc-tpl="233" style="border-top: 1px solid rgb(205, 183, 163); padding-top: 20px;">
+              <h4 data-dc-tpl="234" style="font-family: Marcellus, serif; font-size: 20px; margin: 0px 0px 8px; color: rgb(62, 51, 44);"><span class="sc-interp">No surprise additions</span></h4>
+              <p data-dc-tpl="235" style="font-size: 15.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">If the figure changes you hear why before anything proceeds.</span></p>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+  
+
+  
+  <section data-dc-tpl="237" id="second-opinion" style="background: rgb(239, 236, 226); border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="238" style="max-width: 1180px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px); text-align: center;">
+      <h2 data-dc-tpl="239" style="font-family: Marcellus, serif; font-size: clamp(27px, 3.8vw, 42px); line-height: 1.12; margin: 0px 0px 18px; color: rgb(62, 51, 44);">Been told you need a hip replacement?</h2>
+      <p data-dc-tpl="240" style="font-size: clamp(16.5px, 1.5vw, 18.5px); line-height: 1.6; max-width: 31em; margin: 0px auto 32px; color: rgb(94, 80, 68);">Send us your X-rays. If the pain is coming from your spine, or if we think you should wait, we will say so.</p>
+      <a data-dc-tpl="241" href="#book" style="background: rgb(176, 58, 24); color: rgb(255, 255, 255); padding: 16px 32px; border-radius: 100px; font-size: 15.5px; font-weight: 500; display: inline-block;">Request a second opinion</a>
+    </div>
+  </section>
+  
+
+  <section data-dc-tpl="242" id="faq" style="background: rgb(251, 250, 246);">
+    <div data-dc-tpl="243" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="244" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px);">
+        <h2 data-dc-tpl="245" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">Questions patients ask us</h2>
+        <div data-dc-tpl="246" style="display: flex; flex-direction: column;">
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">Are your hip replacements robotic?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">Will one leg end up longer than the other?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">How long will it last?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">Can I sit cross-legged, or squat?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">Both hips at once?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">What about hip resurfacing?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+            <div data-dc-tpl="248" style="border-top: 1px solid rgb(220, 214, 198);">
+              <button data-dc-tpl="249" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+                <span data-dc-tpl="250"><span class="sc-interp">How soon can I fly home if I have travelled for this?</span></span>
+                <span data-dc-tpl="251" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+              </button>
+              
+            </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="254" id="book" style="background: rgb(58, 103, 149);">
+    <div data-dc-tpl="255" style="max-width: 1180px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px); text-align: center; color: rgb(255, 255, 255);">
+      <h2 data-dc-tpl="256" style="font-family: Marcellus, serif; font-size: clamp(29px, 4.2vw, 46px); line-height: 1.12; margin: 0px 0px 18px;">Let’s have a look at it</h2>
+      <p data-dc-tpl="257" style="font-size: clamp(16.5px, 1.5vw, 18.5px); line-height: 1.6; max-width: 30em; margin: 0px auto 44px;">Leave your number and a coordinator will call you back within one working day.</p>
+      <div data-dc-tpl="258" style="background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(28px, 3.4vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px; text-align: left; max-width: 760px; margin: 0px auto;">
+        <label data-dc-tpl="259" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Full name
+          <input data-dc-tpl="260" type="text" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="261" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Phone
+          <input data-dc-tpl="262" type="tel" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="263" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Email
+          <input data-dc-tpl="264" type="email" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="265" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Preferred centre
+          <select data-dc-tpl="266" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="267">Santacruz</option>
+            <option data-dc-tpl="268">Chembur</option>
+          </select>
+        </label>
+        <label data-dc-tpl="269" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Preferred surgeon
+          <select data-dc-tpl="270" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="271">No preference</option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — knee arthroplasty</span></option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — knee arthroplasty</span></option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — hip arthroplasty</span></option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — sports medicine</span></option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — trauma</span></option>
+            
+              <option data-dc-tpl="273"><span class="sc-interp">Surgeon name — revision surgery</span></option>
+            
+          </select>
+        </label>
+        <label data-dc-tpl="274" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">I would like
+          <select data-dc-tpl="275" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="276">A consultation</option>
+            <option data-dc-tpl="277">A second opinion on my X-rays</option>
+            <option data-dc-tpl="278">A cost estimate</option>
+          </select>
+        </label>
+        
+        <label data-dc-tpl="283" style="grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; font-size: 14.5px; line-height: 1.55; color: rgb(94, 80, 68); text-transform: none; letter-spacing: 0px;">
+          <input data-dc-tpl="284" type="checkbox" style="width: 20px; height: 20px; margin: 2px 0px 0px; accent-color: rgb(82, 68, 59);">
+          <span data-dc-tpl="285">I consent to Nivam Ortho contacting me about my enquiry and storing the details I have given. <a data-dc-tpl="286" href="privacy.html" style="color: rgb(58, 103, 149);">Privacy notice</a></span>
+        </label>
+        <button data-dc-tpl="287" data-form="booking" type="button" style="grid-column: 1 / -1; background: rgb(176, 58, 24); color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 17px; border-radius: 100px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 15.5px; font-weight: 500; cursor: pointer; margin-top: 8px; min-height: 52px;">Request a call back</button>
+      </div>
+      <div data-dc-tpl="288" style="display: flex; gap: 10px; justify-content: center; align-items: baseline; margin-top: 36px; font-size: 16px; flex-wrap: wrap;">
+        <span data-dc-tpl="289">Or call either centre on</span>
+        <span data-dc-tpl="290" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="291" href="tel:+918779234975" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">+91 87792 34975</a><span data-dc-tpl="292" aria-hidden="true" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">/</span><a data-dc-tpl="293" href="tel:+918356070951" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">+91 83560 70951</a></span>
+      </div>
+    </div>
+  </section>
+
+  <footer data-dc-tpl="294" style="background: rgb(239, 236, 226); padding: clamp(48px, 7vw, 72px) clamp(20px, 4vw, 56px) 44px; border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="295" style="max-width: 1400px; margin: 0px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 48px; padding-bottom: 44px;">
+      <div data-dc-tpl="296">
+        <img data-dc-tpl="297" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-ink.png" style="height: 38px; width: auto; display: block; margin-bottom: 20px;">
+        <p data-dc-tpl="298" style="font-size: 15px; line-height: 1.6; margin: 0px; max-width: 24em; color: rgb(94, 80, 68);">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div data-dc-tpl="299" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="300" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Treatments</div>
+        <a data-dc-tpl="301" href="knee-replacement.html">Knee arthritis</a>
+        <a data-dc-tpl="302" href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a data-dc-tpl="303" href="#">Hip arthritis</a>
+        <a data-dc-tpl="304" href="back-pain.html">Back pain</a>
+        <a data-dc-tpl="305" href="sports-injuries.html">Sports injuries</a>
+        <a data-dc-tpl="306" href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div data-dc-tpl="307" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="308" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Nivam</div>
+        <a data-dc-tpl="309" href="index.html#care">Our values</a>
+        <a data-dc-tpl="310" href="our-team.html">Our team</a>
+        <a data-dc-tpl="311" href="index.html#centres">Our centres</a>
+        <a data-dc-tpl="312" href="international.html">International patients</a>
+        <a data-dc-tpl="313" href="research.html">Our research</a>
+      </div>
+      <div data-dc-tpl="314" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="315" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Professionals</div>
+        <a data-dc-tpl="316" href="for-doctors.html#refer">Refer a patient</a>
+        <a data-dc-tpl="317" href="for-doctors.html#fellowship">Fellowship</a>
+        <a data-dc-tpl="318" href="for-doctors.html#join">Careers</a>
+        <a data-dc-tpl="319" href="#cost">Insurance &amp; costs</a>
+      </div>
+    </div>
+    <div data-dc-tpl="320" style="max-width: 1400px; margin: 0px auto; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 13.5px; color: rgb(110, 96, 85); border-top: 1px solid rgb(220, 214, 198); padding-top: 24px;">
+      <span data-dc-tpl="321">© 2026 Nivam Health LLP</span>
+      <span data-dc-tpl="322"><a data-dc-tpl="323" href="privacy.html" style="color: rgb(110, 96, 85);">Privacy notice</a> · <a data-dc-tpl="324" href="terms.html" style="color: rgb(110, 96, 85);">Terms</a></span>
+    </div>
+  </footer></div></div></div>
+<template id="dc-src"><x-dc>
 <helmet>
 <title>Hip Replacement in Mumbai | Robotic, Muscle-Sparing | Nivam Ortho</title>
 <meta name="description" content="Robotic, muscle-sparing hip replacement planned to your anatomy, with limb length measured rather than estimated. Primary and revision surgery in Mumbai.">
@@ -353,7 +986,10 @@
     </div>
   </footer>
 </div>
-</x-dc>
+</x-dc></template>
+<script id="dc-prerender-swap">(function(){var t=document.getElementById('dc-src');if(t){document.body.appendChild(document.importNode(t.content,true));t.remove();}
+var done=false;function swap(){if(done)return;var r=document.getElementById('dc-root');if(r&&r.childElementCount){done=true;var p=document.getElementById('dc-prerender');if(p)p.remove();document.querySelectorAll('[data-prerender]').forEach(function(e){e.remove()});mo.disconnect();}}
+var mo=new MutationObserver(swap);mo.observe(document.documentElement,{childList:true,subtree:true});})();</script>
 <script type="text/x-dc" data-dc-script data-props="{&quot;showSecondOpinion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showCost&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
 class Component extends DCLogic {
   state = { openFaq: -1, wide: true, menuOpen: false };
