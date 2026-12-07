@@ -5,9 +5,160 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<style data-prerender="">
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style data-prerender=""></style>
+<style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<title data-dc-tpl="1" data-prerender="">Patient Stories | Nivam Ortho, Mumbai</title>
+<meta name="description" content="Patients of Nivam Ortho on their knee, hip, spine, sports and fracture treatment." data-dc-tpl="2" data-prerender="">
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet" data-dc-tpl="5" data-prerender="">
+<style data-dc-tpl="6" data-prerender="">
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  img { max-width: 100%; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail" data-dc-tpl="7" data-prerender=""></template>
 </head>
 <body>
-<x-dc>
+<div id="dc-prerender"><div class="sc-host" data-sc-name="patient-stories"><div data-dc-tpl="8" style="font-family: &quot;DM Sans&quot;, sans-serif; color: rgb(82, 68, 59); background: rgb(239, 236, 226);">
+
+  <header data-dc-tpl="9" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(20px, 4vw, 56px); background: rgb(239, 236, 226); position: sticky; top: 0px; z-index: 20;">
+    <a data-dc-tpl="10" href="index.html"><img data-dc-tpl="11" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-blue.png" style="height: clamp(34px, 7vw, 48px); width: auto; display: block;"></a>
+    
+      <nav data-dc-tpl="13" aria-label="Main" style="display: flex; align-items: center; gap: 24px; font-size: 14.5px; white-space: nowrap;">
+        <a data-dc-tpl="14" href="index.html#care">Our values</a>
+        <a data-dc-tpl="15" href="our-team.html">Our team</a>
+        <div data-dc-tpl="16" style="position: relative;"><a data-dc-tpl="17" aria-haspopup="true" aria-expanded="false" href="treatments.html">Treatments<span data-dc-tpl="18" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="31" style="position: relative;"><a data-dc-tpl="32" aria-haspopup="true" aria-expanded="false" href="index.html#centres">Centres<span data-dc-tpl="33" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="40" style="position: relative;"><a data-dc-tpl="41" aria-haspopup="true" aria-expanded="false" href="international.html">International patients<span data-dc-tpl="42" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <a data-dc-tpl="54" href="research.html">Our research</a>
+        <div data-dc-tpl="55" style="position: relative;"><a data-dc-tpl="56" aria-haspopup="true" aria-expanded="false" href="for-doctors.html">For doctors<span data-dc-tpl="57" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+      </nav>
+      <div data-dc-tpl="65" style="display: flex; align-items: center; gap: 20px;">
+        <span data-dc-tpl="66" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="67" href="tel:+918779234975" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 87792 34975</a><span data-dc-tpl="68" aria-hidden="true" style="font-size: 14.5px; color: rgb(110, 96, 85);">/</span><a data-dc-tpl="69" href="tel:+918356070951" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 83560 70951</a></span>
+        <a data-dc-tpl="70" href="index.html#book" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 12px 22px; border-radius: 100px; font-size: 14.5px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center;">Book a consultation</a>
+      </div>
+    
+    
+  </header>
+
+  
+
+  <section data-dc-tpl="125" style="max-width: 1400px; margin: 0px auto; padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 56px) 0px;">
+    <div data-dc-tpl="126" style="display: flex; gap: 10px; align-items: center; font-size: 13.5px; color: rgb(110, 96, 85); margin-bottom: 40px;">
+      <a data-dc-tpl="127" href="index.html" style="color: rgb(110, 96, 85);">Home</a><span data-dc-tpl="128">/</span><span data-dc-tpl="129" style="color: rgb(82, 68, 59);">Patient stories</span>
+    </div>
+    <div data-dc-tpl="130" style="max-width: 44em; padding-bottom: clamp(44px, 5vw, 72px);">
+      <p data-dc-tpl="131" style="font-size: 12.5px; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px 0px 30px;">Hall of fame</p>
+      <h1 data-dc-tpl="132" style="font-family: Marcellus, serif; font-size: clamp(32px, 5vw, 58px); line-height: 1.08; margin: 0px 0px 26px; color: rgb(62, 51, 44); text-wrap: pretty;">Patient stories</h1>
+    </div>
+  </section>
+  <section data-dc-tpl="133" style="max-width: 1400px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px) clamp(56px, 8vw, 104px);">
+    <div data-dc-tpl="134" style="margin: 0px; padding: clamp(24px, 3vw, 36px) clamp(22px, 3vw, 40px); border-top: 1px solid rgb(205, 183, 163); border-bottom: 1px solid rgb(205, 183, 163); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px 48px; align-items: baseline;">
+      <p data-dc-tpl="135" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px;">NMC guidelines</p>
+      <p data-dc-tpl="136" style="font-size: 17px; line-height: 1.6; margin: 0px; color: rgb(62, 51, 44); max-width: 40em; text-wrap: pretty;">We follow the National Medical Commission’s guidelines on professional conduct. We do not publish patient testimonials or before-and-after pictures.</p>
+    </div>
+  </section>
+
+
+  <section data-dc-tpl="137" id="book" style="background: rgb(58, 103, 149);">
+    <div data-dc-tpl="138" style="max-width: 1180px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px); text-align: center; color: rgb(255, 255, 255);">
+      <h2 data-dc-tpl="139" style="font-family: Marcellus, serif; font-size: clamp(27px, 3.8vw, 42px); line-height: 1.12; margin: 0px 0px 18px;">Not sure who you should see?</h2>
+      <p data-dc-tpl="140" style="font-size: clamp(16.5px, 1.5vw, 18.5px); line-height: 1.6; max-width: 32em; margin: 0px auto 36px;">Tell us what is troubling you and a coordinator will book you in with the right surgeon, and call you back within one working day.</p>
+      <div data-dc-tpl="141" style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;">
+        <a data-dc-tpl="142" href="index.html#book" style="background: rgb(251, 250, 246); color: rgb(62, 51, 44); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Request a call back</a>
+        <span data-dc-tpl="143" style="display: inline-flex; flex-wrap: wrap; gap: 12px;"><a data-dc-tpl="144" href="tel:+918779234975" style="border: 1px solid rgba(255, 255, 255, 0.6); color: rgb(255, 255, 255); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">+91 87792 34975</a><a data-dc-tpl="145" href="tel:+918356070951" style="border: 1px solid rgba(255, 255, 255, 0.6); color: rgb(255, 255, 255); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">+91 83560 70951</a></span>
+      </div>
+    </div>
+  </section>
+
+  <footer data-dc-tpl="146" style="background: rgb(239, 236, 226); padding: clamp(48px, 7vw, 72px) clamp(20px, 4vw, 56px) 44px; border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="147" style="max-width: 1400px; margin: 0px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 48px; padding-bottom: 44px;">
+      <div data-dc-tpl="148">
+        <img data-dc-tpl="149" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-ink.png" style="height: 38px; width: auto; display: block; margin-bottom: 20px;">
+        <p data-dc-tpl="150" style="font-size: 15px; line-height: 1.6; margin: 0px; max-width: 24em; color: rgb(94, 80, 68);">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div data-dc-tpl="151" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="152" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Treatments</div>
+        <a data-dc-tpl="153" href="knee-replacement.html">Knee arthritis</a>
+        <a data-dc-tpl="154" href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a data-dc-tpl="155" href="hip-replacement.html">Hip arthritis</a>
+        <a data-dc-tpl="156" href="back-pain.html">Back pain</a>
+        <a data-dc-tpl="157" href="sports-injuries.html">Sports injuries</a>
+        <a data-dc-tpl="158" href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div data-dc-tpl="159" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="160" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Nivam</div>
+        <a data-dc-tpl="161" href="index.html#care">Our values</a>
+        <a data-dc-tpl="162" href="our-team.html">Our team</a>
+        <a data-dc-tpl="163" href="index.html#centres">Our centres</a>
+        <a data-dc-tpl="164" href="patient-stories.html">Patient stories</a>
+        <a data-dc-tpl="165" href="international.html">International patients</a>
+        <a data-dc-tpl="166" href="research.html">Our research</a>
+      </div>
+      <div data-dc-tpl="167" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="168" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Professionals</div>
+        <a data-dc-tpl="169" href="for-doctors.html#refer">Refer a patient</a>
+        <a data-dc-tpl="170" href="for-doctors.html#fellowship">Fellowship</a>
+        <a data-dc-tpl="171" href="for-doctors.html#join">Careers</a>
+        <a data-dc-tpl="172" href="privacy.html">Privacy notice</a>
+      </div>
+    </div>
+    <div data-dc-tpl="173" style="max-width: 1400px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13.5px; color: rgb(110, 96, 85); border-top: 1px solid rgb(220, 214, 198); padding-top: 24px;">
+      <span data-dc-tpl="174">© 2026 Nivam Health LLP</span>
+      <span data-dc-tpl="175"><a data-dc-tpl="176" href="privacy.html" style="color: rgb(110, 96, 85);">Privacy notice</a> · <a data-dc-tpl="177" href="terms.html" style="color: rgb(110, 96, 85);">Terms</a></span>
+    </div>
+  </footer></div></div></div>
+<template id="dc-src"><x-dc>
 <helmet>
 <title>Patient Stories | Nivam Ortho, Mumbai</title>
 <meta name="description" content="Patients of Nivam Ortho on their knee, hip, spine, sports and fracture treatment.">
@@ -132,7 +283,10 @@
   </footer>
 </div>
 
-</x-dc>
+</x-dc></template>
+<script id="dc-prerender-swap">(function(){var t=document.getElementById('dc-src');if(t){document.body.appendChild(document.importNode(t.content,true));t.remove();}
+var done=false;function swap(){if(done)return;var r=document.getElementById('dc-root');if(r&&r.childElementCount){done=true;var p=document.getElementById('dc-prerender');if(p)p.remove();document.querySelectorAll('[data-prerender]').forEach(function(e){e.remove()});mo.disconnect();}}
+var mo=new MutationObserver(swap);mo.observe(document.documentElement,{childList:true,subtree:true});})();</script>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = { wide: true, menuOpen: false };

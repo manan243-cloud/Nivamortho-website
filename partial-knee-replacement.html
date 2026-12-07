@@ -5,9 +5,628 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<style data-prerender="">
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style data-prerender=""></style>
+<style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<title data-dc-tpl="1" data-prerender="">Partial Knee Replacement in Mumbai | Robotic &amp; Oxford | Nivam Ortho</title>
+<meta name="description" content="Partial knee replacement for single-compartment arthritis, robotic fixed-bearing or conventional Oxford mobile-bearing. Natural feel and a faster recovery than a total knee." data-dc-tpl="2" data-prerender="">
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet" data-dc-tpl="5" data-prerender="">
+<style data-dc-tpl="6" data-prerender="">
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  img { max-width: 100%; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail" data-dc-tpl="7" data-prerender=""></template>
+<script src="nivam-forms.js" data-dc-tpl="8" data-prerender=""></script>
+<script type="application/ld+json" id="nivam-schema-partial-knee" data-prerender="">[
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalProcedure",
+    "@id": "https://nivamortho.com/partial-knee-replacement#procedure",
+    "name": "Partial knee replacement (unicompartmental knee arthroplasty)",
+    "url": "https://nivamortho.com/partial-knee-replacement",
+    "procedureType": {
+      "@type": "MedicalProcedureType",
+      "name": "Surgical procedure"
+    },
+    "bodyLocation": "Knee",
+    "howPerformed": "Resurfacing of a single worn compartment through a small incision, preserving the cruciate and collateral ligaments and the unworn compartments.",
+    "preparation": "Clinic examination and weight-bearing X-rays to confirm single-compartment wear, intact ligaments and a correctable deformity, pre-anaesthetic assessment and a written cost estimate before admission.",
+    "followup": "Same-day mobilisation, discharge usually the day after surgery, and a six-week structured physiotherapy programme.",
+    "status": "https://schema.org/ActiveActionStatus",
+    "provider": {
+      "@type": "MedicalOrganization",
+      "@id": "https://nivamortho.com/#organization",
+      "name": "Nivam Ortho",
+      "url": "https://nivamortho.com/",
+      "medicalSpecialty": "Orthopedic",
+      "telephone": "+91-87792-34975",
+      "areaServed": {
+        "@type": "City",
+        "name": "Mumbai"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://nivamortho.com/partial-knee-replacement#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is a partial knee a lesser operation than a total?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a smaller operation, not a lesser one. It is technically less forgiving, which is why selection and accuracy matter so much. Put into the right knee and put in accurately, it gives a knee that feels more like your own."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will it wear out sooner than a total knee?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Revision rates for partial knees are somewhat higher across national registries, largely because they are done in younger, more active patients who ask more of the joint. If it does wear out, converting to a total knee is a straightforward operation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you know only one compartment is worn?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Weight-bearing X-rays taken in a specific way, examination of the ligaments, and an MRI where the picture is not clear. We do not decide from a report alone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if you open the knee and find more wear than expected?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We tell you before surgery that this can happen and we plan for it. Consent covers converting to a total knee in the same sitting, so you are not woken up to be asked."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How soon will I walk?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The same day. Most patients are home the day after surgery and off a stick considerably sooner than after a total knee."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I kneel and sit cross-legged afterwards?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually, and more comfortably than after a total knee, because the ligaments and the rest of the joint are untouched."
+        }
+      }
+    ]
+  }
+]</script>
 </head>
 <body>
-<x-dc>
+<div id="dc-prerender"><div class="sc-host" data-sc-name="partial-knee-replacement"><div data-dc-tpl="9" style="font-family: &quot;DM Sans&quot;, sans-serif; color: rgb(82, 68, 59); background: rgb(239, 236, 226);">
+
+  <header data-dc-tpl="10" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(20px, 4vw, 56px); background: rgb(239, 236, 226); position: sticky; top: 0px; z-index: 20;">
+    <a data-dc-tpl="11" href="index.html"><img data-dc-tpl="12" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-blue.png" style="height: clamp(34px, 7vw, 48px); width: auto; display: block;"></a>
+    
+      <nav data-dc-tpl="14" aria-label="Main" style="display: flex; align-items: center; gap: 24px; font-size: 14.5px; white-space: nowrap;">
+        <a data-dc-tpl="15" href="index.html#care">Our values</a>
+        <a data-dc-tpl="16" href="our-team.html">Our team</a>
+        <div data-dc-tpl="17" style="position: relative;"><a data-dc-tpl="18" aria-haspopup="true" aria-expanded="false" href="treatments.html" style="color: rgb(58, 103, 149);">Treatments<span data-dc-tpl="19" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="32" style="position: relative;"><a data-dc-tpl="33" aria-haspopup="true" aria-expanded="false" href="index.html#centres">Centres<span data-dc-tpl="34" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <div data-dc-tpl="41" style="position: relative;"><a data-dc-tpl="42" aria-haspopup="true" aria-expanded="false" href="international.html">International patients<span data-dc-tpl="43" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+        <a data-dc-tpl="55" href="research.html">Our research</a>
+        <div data-dc-tpl="56" style="position: relative;"><a data-dc-tpl="57" aria-haspopup="true" aria-expanded="false" href="for-doctors.html">For doctors<span data-dc-tpl="58" aria-hidden="true" style="font-size: 10px; margin-left: 5px; position: relative; top: -1px;">▾</span></a></div>
+      </nav>
+      <div data-dc-tpl="66" style="display: flex; align-items: center; gap: 20px;">
+        <span data-dc-tpl="67" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="68" href="tel:+918779234975" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 87792 34975</a><span data-dc-tpl="69" aria-hidden="true" style="font-size: 14.5px; color: rgb(110, 96, 85);">/</span><a data-dc-tpl="70" href="tel:+918356070951" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 83560 70951</a></span>
+        <a data-dc-tpl="71" href="#book" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 12px 22px; border-radius: 100px; font-size: 14.5px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center;">Book a consultation</a>
+      </div>
+    
+    
+  </header>
+
+  
+
+  <section data-dc-tpl="126" style="max-width: 1560px; margin: 0px auto; padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 56px) 0px;">
+    <div data-dc-tpl="127" style="display: flex; gap: 10px; align-items: center; font-size: 13.5px; color: rgb(110, 96, 85); margin-bottom: 40px;">
+      <a data-dc-tpl="128" href="index.html" style="color: rgb(110, 96, 85);">Home</a><span data-dc-tpl="129">/</span><a data-dc-tpl="130" href="treatments.html" style="color: rgb(110, 96, 85);">Treatments</a><span data-dc-tpl="131">/</span><span data-dc-tpl="132" style="color: rgb(82, 68, 59);">Partial knee replacement</span>
+    </div>
+    <div data-dc-tpl="133" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(38px, 5vw, 80px); align-items: center; padding-bottom: 88px;">
+      <div data-dc-tpl="134">
+        <p data-dc-tpl="135" style="font-size: 12.5px; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px 0px 30px;">Partial knee replacement</p>
+        <h1 data-dc-tpl="136" style="font-family: Marcellus, serif; font-size: clamp(32px, 5.4vw, 62px); line-height: 1.08; margin: 0px 0px 26px; color: rgb(62, 51, 44); text-wrap: pretty;">Half a knee, when half is all that is worn</h1>
+        <p data-dc-tpl="137" style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.62; max-width: 32em; margin: 0px 0px 36px; color: rgb(94, 80, 68); text-wrap: pretty;">For many patients, only one compartment of their knee is worn. Replacing only that part of the knee keeps your normal ligaments, the natural feel of your knee, gets you back in the game in weeks rather than months. Ask us if a partial knee replacement would work for you!</p>
+        <div data-dc-tpl="138" style="display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 22px;">
+          <a data-dc-tpl="139" href="#book" style="background: rgb(176, 58, 24); color: rgb(255, 255, 255); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Book a consultation</a>
+          <a data-dc-tpl="140" href="#candidacy" style="border: 1px solid rgb(205, 183, 163); color: rgb(82, 68, 59); padding: 16px 30px; border-radius: 100px; font-size: 15.5px; font-weight: 500;">Am I a candidate?</a>
+        </div>
+        <p data-dc-tpl="141" style="font-size: 14.5px; color: rgb(110, 96, 85); margin: 0px;">Been told you need a full knee replacement? A partial may still be on the table — <a data-dc-tpl="142" href="#second-opinion" style="color: rgb(58, 103, 149);">send us your X-rays</a>.</p>
+      </div>
+      <img data-dc-tpl="143" alt="Illustration of a partial knee replacement, with one side of the joint resurfaced and the ligaments kept" width="928" height="1152" src="assets/partial-knee-illustration.webp" style="display: block; width: 100%; height: clamp(260px, 44vw, 540px); object-fit: cover; object-position: center 45%; border-radius: 6px;">
+    </div>
+  </section>
+
+  <nav data-dc-tpl="144" style="background: rgb(251, 250, 246); border-top: 1px solid rgb(220, 214, 198); border-bottom: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="145" style="max-width: 1560px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px); display: flex; gap: 12px 30px; flex-wrap: wrap; font-size: 14.5px;">
+      
+        <a data-dc-tpl="147" href="#candidacy" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Am I a candidate?</span></a>
+      
+        <a data-dc-tpl="147" href="#difference" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Partial vs total</span></a>
+      
+        <a data-dc-tpl="147" href="#robotic" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Our programme</span></a>
+      
+        <a data-dc-tpl="147" href="#recovery" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Recovery</span></a>
+      
+        <a data-dc-tpl="147" href="#cost" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Cost &amp; insurance</span></a>
+      
+        <a data-dc-tpl="147" href="#faq" style="padding: 18px 0px; color: rgb(94, 80, 68); white-space: nowrap;"><span class="sc-interp">Questions</span></a>
+      
+    </div>
+  </nav>
+
+  <section data-dc-tpl="148" id="candidacy" style="max-width: 1560px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px);">
+    <div data-dc-tpl="149" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: clamp(40px, 4.5vw, 60px);">
+      <h2 data-dc-tpl="150" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44); max-width: 22em;">Whether you are a candidate is not a matter of preference</h2>
+      <p data-dc-tpl="151" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); max-width: 34em;">It is decided on examination and imaging.</p>
+    </div>
+
+    <div data-dc-tpl="152" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: clamp(28px, 3.5vw, 52px); border-top: 1px solid rgb(220, 214, 198); padding-top: clamp(28px, 3vw, 38px); margin-bottom: clamp(44px, 5vw, 68px);">
+      
+        <div data-dc-tpl="154" style="display: flex; flex-direction: column; gap: 10px;">
+          <span data-dc-tpl="155" style="font-family: Marcellus, serif; font-size: clamp(26px, 2.9vw, 36px); color: rgb(62, 51, 44); line-height: 1.05;"><span class="sc-interp">1 in 3</span></span>
+          <span data-dc-tpl="156" style="font-size: 16px; line-height: 1.6; color: rgb(94, 80, 68); max-width: 24em;"><span class="sc-interp">Arthritic knees are suitable for a partial replacement, on examination and imaging</span></span>
+        </div>
+      
+        <div data-dc-tpl="154" style="display: flex; flex-direction: column; gap: 10px;">
+          <span data-dc-tpl="155" style="font-family: Marcellus, serif; font-size: clamp(26px, 2.9vw, 36px); color: rgb(62, 51, 44); line-height: 1.05;"><span class="sc-interp">Natural feel</span></span>
+          <span data-dc-tpl="156" style="font-size: 16px; line-height: 1.6; color: rgb(94, 80, 68); max-width: 24em;"><span class="sc-interp">Cruciates and collaterals are kept, which is why the knee still feels like yours</span></span>
+        </div>
+      
+        <div data-dc-tpl="154" style="display: flex; flex-direction: column; gap: 10px;">
+          <span data-dc-tpl="155" style="font-family: Marcellus, serif; font-size: clamp(26px, 2.9vw, 36px); color: rgb(62, 51, 44); line-height: 1.05;"><span class="sc-interp">Rapid recovery</span></span>
+          <span data-dc-tpl="156" style="font-size: 16px; line-height: 1.6; color: rgb(94, 80, 68); max-width: 24em;"><span class="sc-interp">Recovery is measured in days rather than weeks compared with a total knee</span></span>
+        </div>
+      
+    </div>
+
+    <div data-dc-tpl="157" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(20px, 2.2vw, 28px); align-items: start;">
+      <div data-dc-tpl="158" style="background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(28px, 3vw, 44px); height: 100%;">
+        <h3 data-dc-tpl="159" style="font-family: Marcellus, serif; font-size: 25px; margin: 0px 0px 22px; color: rgb(62, 51, 44);">It suits you if</h3>
+        <div data-dc-tpl="160" style="display: flex; flex-direction: column; gap: 15px;">
+          
+            <div data-dc-tpl="162" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="163" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+              <p data-dc-tpl="164" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Wear confined to one compartment, usually the inner side of the knee</span></p>
+            </div>
+          
+            <div data-dc-tpl="162" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="163" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+              <p data-dc-tpl="164" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Ligaments intact and the knee straightens fully</span></p>
+            </div>
+          
+            <div data-dc-tpl="162" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="163" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+              <p data-dc-tpl="164" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Pain you can point to on one side of the joint rather than all round it</span></p>
+            </div>
+          
+            <div data-dc-tpl="162" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="163" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+              <p data-dc-tpl="164" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Deformity that corrects when the surgeon holds the knee</span></p>
+            </div>
+          
+            <div data-dc-tpl="162" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="163" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+              <p data-dc-tpl="164" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">You want to keep as much of your own knee as the joint allows</span></p>
+            </div>
+          
+        </div>
+      </div>
+      <div data-dc-tpl="165" style="border: 1px solid rgb(220, 214, 198); border-radius: 6px; padding: clamp(28px, 3vw, 44px); height: 100%;">
+        <h3 data-dc-tpl="166" style="font-family: Marcellus, serif; font-size: 25px; margin: 0px 0px 22px; color: rgb(62, 51, 44);">A total knee is the better operation if</h3>
+        <div data-dc-tpl="167" style="display: flex; flex-direction: column; gap: 15px;">
+          
+            <div data-dc-tpl="169" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="170" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+              <p data-dc-tpl="171" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Wear in more than one compartment, or a worn kneecap joint that hurts</span></p>
+            </div>
+          
+            <div data-dc-tpl="169" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="170" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+              <p data-dc-tpl="171" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">A torn or absent anterior cruciate ligament</span></p>
+            </div>
+          
+            <div data-dc-tpl="169" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="170" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+              <p data-dc-tpl="171" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">A fixed bend, or a deformity that will not correct on examination</span></p>
+            </div>
+          
+            <div data-dc-tpl="169" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+              <span data-dc-tpl="170" style="color: rgb(205, 183, 163); font-size: 15px;">—</span>
+              <p data-dc-tpl="171" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Inflammatory arthritis, which affects the whole joint lining rather than one surface</span></p>
+            </div>
+          
+        </div>
+        <p data-dc-tpl="172" style="font-size: 16px; line-height: 1.6; margin: 24px 0px 0px; color: rgb(94, 80, 68);">If that is you, nothing is lost. Read about <a data-dc-tpl="173" href="knee-replacement.html" style="color: rgb(58, 103, 149);">how we do total knee replacement</a> — more than 1,500 a year, muscle-sparing, and robotically planned.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="174" id="difference" style="background: rgb(251, 250, 246);">
+    <div data-dc-tpl="175" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="176" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 56px;">
+        <h2 data-dc-tpl="177" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">Partial and total, side by side</h2>
+        <p data-dc-tpl="178" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68); max-width: 40em;">Both are good operations. They are simply answers to different knees. This is the comparison we draw on paper in clinic.</p>
+      </div>
+      <div data-dc-tpl="179" style="display: flex; flex-direction: column;">
+        <div data-dc-tpl="180" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px 40px; padding: 0px 0px 16px; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85);">
+          <div data-dc-tpl="181"></div>
+          <div data-dc-tpl="182">Partial knee</div>
+          <div data-dc-tpl="183">Total knee</div>
+        </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">What is removed</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">One worn compartment resurfaced. The rest of the joint, and all four ligaments, stay.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Both femoral surfaces and the tibial surface replaced; the anterior cruciate is sacrificed.</span></p>
+          </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">How it feels</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Closer to a normal knee. Most patients stop thinking of it as an implant.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Excellent pain relief, though most patients can tell it is a replacement.</span></p>
+          </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">Painkillers</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Less pain after surgery, so most patients need fewer painkillers and come off them sooner.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">More support for pain in the early weeks, with a longer course of painkillers.</span></p>
+          </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">Back to normal</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Quicker than a total knee. Walking aids down within a fortnight for most, driving around week three.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Six to eight weeks for 60 to 80 per cent of the recovery, with driving usually around week four to six.</span></p>
+          </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">Suitability</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Roughly one in three arthritic knees.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Suits almost any pattern of wear, including the worst.</span></p>
+          </div>
+        
+          <div data-dc-tpl="185" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px 40px; padding: 24px 0px; border-top: 1px solid rgb(220, 214, 198);">
+            <div data-dc-tpl="186" style="font-size: 16.5px; color: rgb(62, 51, 44);"><span class="sc-interp">If it wears out</span></div>
+            <p data-dc-tpl="187" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Can be revised to a total knee, which is a more straightforward revision than most.</span></p>
+            <p data-dc-tpl="188" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Revision is a bigger operation, though uncommon within fifteen years.</span></p>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="189" id="robotic" style="background: rgb(58, 103, 149); color: rgb(255, 255, 255);">
+    <div data-dc-tpl="190" style="max-width: 1400px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="191" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(38px, 5vw, 80px); margin-bottom: 56px;">
+        <div data-dc-tpl="192">
+          <span data-dc-tpl="193" style="font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85;">Our partial knee programme</span>
+          <h2 data-dc-tpl="194" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 16px 0px 0px;">Excellence with or without the robot</h2>
+        </div>
+        <p data-dc-tpl="195" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; max-width: 40em;">Our programme is anchored on two operations: the mobile-bearing Oxford partial, done conventionally, and the fixed-bearing robotic partial. We use two robotic platforms for the robotic cases. Ask us more in the clinic about how we choose between them.</p>
+      </div>
+      <div data-dc-tpl="196" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 32px;">
+        
+          <div data-dc-tpl="198" style="border-top: 1px solid rgba(255, 255, 255, 0.35); padding-top: 24px;">
+            <h3 data-dc-tpl="199" style="font-family: Marcellus, serif; font-size: clamp(22px, 2.2vw, 27px); margin: 0px 0px 12px;"><span class="sc-interp">The conventional Oxford</span></h3>
+            <p data-dc-tpl="200" style="font-size: 16.5px; line-height: 1.65; margin: 0px;"><span class="sc-interp">A mobile-bearing partial with the longest published track record of any partial knee. Done by hand, by surgeons who do this operation often enough to do it accurately.</span></p>
+          </div>
+        
+          <div data-dc-tpl="198" style="border-top: 1px solid rgba(255, 255, 255, 0.35); padding-top: 24px;">
+            <h3 data-dc-tpl="199" style="font-family: Marcellus, serif; font-size: clamp(22px, 2.2vw, 27px); margin: 0px 0px 12px;"><span class="sc-interp">The robotic partial</span></h3>
+            <p data-dc-tpl="200" style="font-size: 16.5px; line-height: 1.65; margin: 0px;"><span class="sc-interp">A fixed-bearing implant planned against your own anatomy before the first cut, with the arm holding the surgeon to that plan.</span></p>
+          </div>
+        
+          <div data-dc-tpl="198" style="border-top: 1px solid rgba(255, 255, 255, 0.35); padding-top: 24px;">
+            <h3 data-dc-tpl="199" style="font-family: Marcellus, serif; font-size: clamp(22px, 2.2vw, 27px); margin: 0px 0px 12px;"><span class="sc-interp">Balanced for your natural ligaments</span></h3>
+            <p data-dc-tpl="200" style="font-size: 16.5px; line-height: 1.65; margin: 0px;"><span class="sc-interp">Every partial knee is balanced for your own ligaments through the whole range of knee motion. This is what makes your knee feel natural!</span></p>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="201" id="recovery" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+    <div data-dc-tpl="202" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px); margin-bottom: 60px; align-items: end;">
+      <div data-dc-tpl="203">
+        <h2 data-dc-tpl="204" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px 0px 18px; color: rgb(62, 51, 44);">The six weeks after</h2>
+        <p data-dc-tpl="205" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px; color: rgb(94, 80, 68);">The recovery is the reason most patients want a partial. It is genuinely quicker — but it is still knee surgery, and the first week asks something of you.</p>
+      </div>
+      
+    </div>
+    <div data-dc-tpl="206" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 24px;">
+      
+        <div data-dc-tpl="208" style="border-top: 2px solid rgb(176, 58, 24); padding-top: 24px;">
+          <div data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 15px; letter-spacing: 0.08em; color: rgb(176, 58, 24); margin-bottom: 12px;"><span class="sc-interp">DAY 0</span></div>
+          <h3 data-dc-tpl="210" style="font-family: Marcellus, serif; font-size: 24px; line-height: 1.2; margin: 0px 0px 14px; color: rgb(62, 51, 44);"><span class="sc-interp">You stand</span></h3>
+          <p data-dc-tpl="211" style="font-size: 16px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Surgery takes under an hour through a small incision. Most patients are helped to their feet the same evening.</span></p>
+          
+        </div>
+      
+        <div data-dc-tpl="208" style="border-top: 2px solid rgb(176, 58, 24); padding-top: 24px;">
+          <div data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 15px; letter-spacing: 0.08em; color: rgb(176, 58, 24); margin-bottom: 12px;"><span class="sc-interp">DAY 1</span></div>
+          <h3 data-dc-tpl="210" style="font-family: Marcellus, serif; font-size: 24px; line-height: 1.2; margin: 0px 0px 14px; color: rgb(62, 51, 44);"><span class="sc-interp">You go home</span></h3>
+          <p data-dc-tpl="211" style="font-size: 16px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Walking unaided or with a stick, stairs with support, and discharge usually the day after surgery.</span></p>
+          
+            <img data-dc-tpl="213" alt="Nivam Recovery Hero giving a thumbs up" width="900" height="900" src="assets/nivam-recovery-hero.webp" style="display: block; width: 120px; height: 120px; margin: 18px 0px 0px;">
+          
+        </div>
+      
+        <div data-dc-tpl="208" style="border-top: 2px solid rgb(176, 58, 24); padding-top: 24px;">
+          <div data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 15px; letter-spacing: 0.08em; color: rgb(176, 58, 24); margin-bottom: 12px;"><span class="sc-interp">WEEKS 1–2</span></div>
+          <h3 data-dc-tpl="210" style="font-family: Marcellus, serif; font-size: 24px; line-height: 1.2; margin: 0px 0px 14px; color: rgb(62, 51, 44);"><span class="sc-interp">The swelling settles</span></h3>
+          <p data-dc-tpl="211" style="font-size: 16px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Less bruising and stiffness than a total knee, but ice, elevation and your exercises still do the work.</span></p>
+          
+        </div>
+      
+        <div data-dc-tpl="208" style="border-top: 2px solid rgb(176, 58, 24); padding-top: 24px;">
+          <div data-dc-tpl="209" style="font-family: Marcellus, serif; font-size: 15px; letter-spacing: 0.08em; color: rgb(176, 58, 24); margin-bottom: 12px;"><span class="sc-interp">WEEKS 3–6</span></div>
+          <h3 data-dc-tpl="210" style="font-family: Marcellus, serif; font-size: 24px; line-height: 1.2; margin: 0px 0px 14px; color: rgb(62, 51, 44);"><span class="sc-interp">Back to your life</span></h3>
+          <p data-dc-tpl="211" style="font-size: 16px; line-height: 1.65; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Walking without any walking aids, driving usually around week three, and travelling and commuting soon after. Most patients are back to routine life, with full movement, by six weeks. Sport and long walks are discussed at your six-week review.</span></p>
+          
+        </div>
+      
+    </div>
+  </section>
+
+  <section data-dc-tpl="214" id="cost" style="background: rgb(251, 250, 246);">
+    <div data-dc-tpl="215" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+      <div data-dc-tpl="216" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: clamp(38px, 5vw, 80px); margin-bottom: clamp(44px, 5vw, 64px);">
+        <div data-dc-tpl="217">
+          <span data-dc-tpl="218" style="font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(110, 96, 85);">Cost and insurance</span>
+          <h2 data-dc-tpl="219" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 16px 0px 0px; color: rgb(62, 51, 44);">What it will cost</h2>
+        </div>
+        <div data-dc-tpl="220">
+          <p data-dc-tpl="221" style="font-size: clamp(16px, 1.4vw, 17.5px); line-height: 1.65; margin: 0px 0px 18px; color: rgb(94, 80, 68); max-width: 40em;">Cashless with every major insurer, and with the corporate health schemes we are empanelled with. Our team files your pre-authorisation, chases it, and gives you a written estimate before you are admitted.</p>
+          <a data-dc-tpl="222" href="#book" style="font-size: 15.5px; color: rgb(58, 103, 149);">Request an estimate →</a>
+        </div>
+      </div>
+      <div data-dc-tpl="223" style="border-top: 1px solid rgb(220, 214, 198); padding-top: clamp(26px, 3vw, 34px);">
+        <h3 data-dc-tpl="224" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px 0px clamp(24px, 3vw, 34px); font-weight: 400;">What moves the number</h3>
+        <div data-dc-tpl="225" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: clamp(28px, 3.5vw, 52px);">
+          
+            <div data-dc-tpl="227" style="display: flex; flex-direction: column; gap: 10px;">
+              <div data-dc-tpl="228" style="font-family: Marcellus, serif; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.15; color: rgb(62, 51, 44);"><span class="sc-interp">Robotic assistance</span></div>
+              <p data-dc-tpl="229" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68); max-width: 26em;"><span class="sc-interp">A robotic partial carries a consumables cost per case. We will show it as a separate line on your estimate rather than folding it in.</span></p>
+            </div>
+          
+            <div data-dc-tpl="227" style="display: flex; flex-direction: column; gap: 10px;">
+              <div data-dc-tpl="228" style="font-family: Marcellus, serif; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.15; color: rgb(62, 51, 44);"><span class="sc-interp">Your insurance cover</span></div>
+              <p data-dc-tpl="229" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68); max-width: 26em;"><span class="sc-interp">Your policy's room-rent and package limits shape your final figure more than anything we control.</span></p>
+            </div>
+          
+            <div data-dc-tpl="227" style="display: flex; flex-direction: column; gap: 10px;">
+              <div data-dc-tpl="228" style="font-family: Marcellus, serif; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.15; color: rgb(62, 51, 44);"><span class="sc-interp">Length of stay</span></div>
+              <p data-dc-tpl="229" style="font-size: 16px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68); max-width: 26em;"><span class="sc-interp">Most patients go home the day after surgery. Existing medical conditions can extend that.</span></p>
+            </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section data-dc-tpl="231" id="second-opinion" style="max-width: 1180px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px); text-align: center;">
+    <h2 data-dc-tpl="232" style="font-family: Marcellus, serif; font-size: clamp(27px, 3.8vw, 42px); line-height: 1.12; margin: 0px 0px 20px; color: rgb(62, 51, 44);">Told you need the whole knee replaced?</h2>
+    <p data-dc-tpl="233" style="font-size: clamp(16.5px, 1.5vw, 18.5px); line-height: 1.62; max-width: 34em; margin: 0px auto 36px; color: rgb(94, 80, 68);">Send us your X-rays and reports. One of our knee surgeons will tell you whether a partial is possible in your knee — and will say no if it is not.</p>
+    <a data-dc-tpl="234" href="#book" style="background: rgb(176, 58, 24); color: rgb(255, 255, 255); padding: 16px 32px; border-radius: 100px; font-size: 15.5px; font-weight: 500; display: inline-block;">Request a second opinion</a>
+  </section>
+  
+
+  <section data-dc-tpl="235" id="faq" style="max-width: 1560px; margin: 0px auto; padding: clamp(56px, 8vw, 104px) clamp(20px, 4vw, 56px);">
+    <div data-dc-tpl="236" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(38px, 6vw, 88px);">
+      <h2 data-dc-tpl="237" style="font-family: Marcellus, serif; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.14; margin: 0px; color: rgb(62, 51, 44);">Questions patients ask us</h2>
+      <div data-dc-tpl="238" style="display: flex; flex-direction: column;">
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">Is a partial knee a lesser operation than a total?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">Will it wear out sooner than a total knee?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">How do you know only one compartment is worn?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">What if you open the knee and find more wear than expected?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">How soon will I walk?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+          <div data-dc-tpl="240" style="border-top: 1px solid rgb(220, 214, 198);">
+            <button data-dc-tpl="241" type="button" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 24px 0px; text-align: left; cursor: pointer; font-family: Marcellus, serif; font-size: 22px; line-height: 1.25; color: rgb(62, 51, 44); min-height: 44px;">
+              <span data-dc-tpl="242"><span class="sc-interp">Can I kneel and sit cross-legged afterwards?</span></span>
+              <span data-dc-tpl="243" style="font-family: &quot;DM Sans&quot;, sans-serif; font-size: 20px; color: rgb(58, 103, 149); flex: 0 0 auto;"><span class="sc-interp">+</span></span>
+            </button>
+            
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section data-dc-tpl="246" id="book" style="background: rgb(58, 103, 149);">
+    <div data-dc-tpl="247" style="max-width: 1180px; margin: 0px auto; padding: clamp(52px, 7.5vw, 96px) clamp(20px, 4vw, 56px); text-align: center; color: rgb(255, 255, 255);">
+      <h2 data-dc-tpl="248" style="font-family: Marcellus, serif; font-size: clamp(29px, 4.2vw, 46px); line-height: 1.12; margin: 0px 0px 18px;">Let’s have a look at it</h2>
+      <p data-dc-tpl="249" style="font-size: clamp(16.5px, 1.5vw, 18.5px); line-height: 1.6; max-width: 30em; margin: 0px auto 44px; opacity: 0.95;">Leave your number and a coordinator will call you back within one working day.</p>
+      <div data-dc-tpl="250" style="background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(22px, 5vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px; text-align: left; max-width: 760px; margin: 0px auto;">
+        <label data-dc-tpl="251" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Full name
+          <input data-dc-tpl="252" type="text" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="253" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Phone
+          <input data-dc-tpl="254" type="tel" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="255" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Email
+          <input data-dc-tpl="256" type="email" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+        </label>
+        <label data-dc-tpl="257" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Preferred centre
+          <select data-dc-tpl="258" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="259">Santacruz</option>
+            <option data-dc-tpl="260">Chembur</option>
+          </select>
+        </label>
+        <label data-dc-tpl="261" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">Preferred surgeon
+          <select data-dc-tpl="262" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="263">No preference</option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — knee arthroplasty</span></option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — knee arthroplasty</span></option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — hip arthroplasty</span></option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — sports medicine</span></option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — trauma</span></option>
+            
+              <option data-dc-tpl="265"><span class="sc-interp">Surgeon name — revision surgery</span></option>
+            
+          </select>
+        </label>
+        <label data-dc-tpl="266" style="display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(110, 96, 85);">I would like
+          <select data-dc-tpl="267" style="border: 1px solid rgb(220, 214, 198); background: rgb(255, 255, 255); padding: 14px; border-radius: 3px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 16px; color: rgb(82, 68, 59); text-transform: none; letter-spacing: 0px;">
+            <option data-dc-tpl="268">A consultation</option>
+            <option data-dc-tpl="269">A second opinion on my X-rays</option>
+            <option data-dc-tpl="270">A cost estimate</option>
+          </select>
+        </label>
+        
+        <label data-dc-tpl="275" style="grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; font-size: 14.5px; line-height: 1.55; color: rgb(94, 80, 68); text-transform: none; letter-spacing: 0px;">
+          <input data-dc-tpl="276" type="checkbox" style="width: 20px; height: 20px; margin: 2px 0px 0px; accent-color: rgb(82, 68, 59);">
+          <span data-dc-tpl="277">I consent to Nivam Ortho contacting me about this enquiry, by phone, WhatsApp or email using the details above, and to my details being stored for that purpose. You can withdraw this at any time. <a data-dc-tpl="278" href="privacy.html" style="color: rgb(58, 103, 149);">Privacy notice</a></span>
+        </label>
+        <button data-dc-tpl="279" data-form="booking" type="button" style="grid-column: 1 / -1; background: rgb(176, 58, 24); color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 17px; border-radius: 100px; font-family: &quot;DM Sans&quot;, sans-serif; font-size: 15.5px; font-weight: 500; cursor: pointer; margin-top: 8px;">Request a call back</button>
+      </div>
+      <div data-dc-tpl="280" style="display: flex; gap: 10px; justify-content: center; align-items: baseline; margin-top: 36px; font-size: 16px; opacity: 0.95;">
+        <span data-dc-tpl="281">Or call either centre on</span>
+        <span data-dc-tpl="282" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="283" href="tel:+918779234975" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">+91 87792 34975</a><span data-dc-tpl="284" aria-hidden="true" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">/</span><a data-dc-tpl="285" href="tel:+918356070951" style="font-size: 19px; font-family: Marcellus, serif; color: rgb(255, 255, 255);">+91 83560 70951</a></span>
+      </div>
+    </div>
+  </section>
+
+  <footer data-dc-tpl="286" style="background: rgb(239, 236, 226); padding: clamp(48px, 7vw, 72px) clamp(20px, 4vw, 56px) 44px; border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="287" style="max-width: 1400px; margin: 0px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 48px; padding-bottom: 44px;">
+      <div data-dc-tpl="288">
+        <img data-dc-tpl="289" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-ink.png" style="height: 38px; width: auto; display: block; margin-bottom: 20px;">
+        <p data-dc-tpl="290" style="font-size: 15px; line-height: 1.6; margin: 0px; max-width: 24em; color: rgb(94, 80, 68);">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div data-dc-tpl="291" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="292" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Treatments</div>
+        <a data-dc-tpl="293" href="knee-replacement.html">Knee arthritis</a>
+        <a data-dc-tpl="294" href="#">Partial knee replacement</a>
+        <a data-dc-tpl="295" href="hip-replacement.html">Hip arthritis</a>
+        <a data-dc-tpl="296" href="back-pain.html">Back pain</a>
+        <a data-dc-tpl="297" href="sports-injuries.html">Sports injuries</a>
+        <a data-dc-tpl="298" href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div data-dc-tpl="299" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="300" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Nivam</div>
+        <a data-dc-tpl="301" href="index.html#care">Our values</a>
+        <a data-dc-tpl="302" href="our-team.html">Our team</a>
+        <a data-dc-tpl="303" href="index.html#centres">Our centres</a>
+        <a data-dc-tpl="304" href="patient-stories.html">Patient stories</a>
+        <a data-dc-tpl="305" href="international.html">International patients</a>
+        <a data-dc-tpl="306" href="research.html">Our research</a>
+      </div>
+      <div data-dc-tpl="307" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="308" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Professionals</div>
+        <a data-dc-tpl="309" href="for-doctors.html#refer">Refer a patient</a>
+        <a data-dc-tpl="310" href="for-doctors.html#fellowship">Fellowship</a>
+        <a data-dc-tpl="311" href="for-doctors.html#join">Careers</a>
+        <a data-dc-tpl="312" href="#cost">Insurance &amp; costs</a>
+      </div>
+    </div>
+    <div data-dc-tpl="313" style="max-width: 1400px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13.5px; color: rgb(110, 96, 85); border-top: 1px solid rgb(220, 214, 198); padding-top: 24px;">
+      <span data-dc-tpl="314">© 2026 Nivam Health LLP</span>
+      <span data-dc-tpl="315"><a data-dc-tpl="316" href="privacy.html" style="color: rgb(110, 96, 85);">Privacy notice</a> · <a data-dc-tpl="317" href="terms.html" style="color: rgb(110, 96, 85);">Terms</a></span>
+    </div>
+  </footer></div></div></div>
+<template id="dc-src"><x-dc>
 <helmet>
 <title>Partial Knee Replacement in Mumbai | Robotic &amp; Oxford | Nivam Ortho</title>
 <meta name="description" content="Partial knee replacement for single-compartment arthritis, robotic fixed-bearing or conventional Oxford mobile-bearing. Natural feel and a faster recovery than a total knee.">
@@ -346,7 +965,10 @@
   </footer>
 </div>
 
-</x-dc>
+</x-dc></template>
+<script id="dc-prerender-swap">(function(){var t=document.getElementById('dc-src');if(t){document.body.appendChild(document.importNode(t.content,true));t.remove();}
+var done=false;function swap(){if(done)return;var r=document.getElementById('dc-root');if(r&&r.childElementCount){done=true;var p=document.getElementById('dc-prerender');if(p)p.remove();document.querySelectorAll('[data-prerender]').forEach(function(e){e.remove()});mo.disconnect();}}
+var mo=new MutationObserver(swap);mo.observe(document.documentElement,{childList:true,subtree:true});})();</script>
 <script type="text/x-dc" data-dc-script data-props="{&quot;showSecondOpinion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
 class Component extends DCLogic {
   state = { wide: true, menuOpen: false, openFaq: -1 };

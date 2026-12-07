@@ -5,9 +5,470 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<style data-prerender="">
+    .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
+      border:1px solid color-mix(in srgb,currentColor 50%,transparent);
+      border-radius:2px;box-sizing:border-box;overflow:hidden}
+    @keyframes sc-shine{0%{background-position:100% 50%}100%{background-position:0% 50%}}
+    html.sc-dc-streaming .sc-placeholder,
+    html.sc-dc-streaming .sc-interp.sc-missing{position:relative;
+      background:color-mix(in srgb,currentColor 5%,transparent);
+      border-color:transparent}
+    html.sc-dc-streaming .sc-placeholder::before,
+    html.sc-dc-streaming .sc-interp.sc-missing::before{content:'';
+      position:absolute;inset:0;pointer-events:none;
+      background:linear-gradient(90deg,rgba(217,119,87,0) 25%,rgba(247,225,211,.95) 37%,rgba(217,119,87,0) 63%);
+      background-size:400% 100%;animation:sc-shine 1.4s ease infinite}
+    html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before,
+    html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before{animation:none;
+      background:color-mix(in srgb,currentColor 8%,transparent)}
+    .sc-placeholder-error{padding:4px 8px;font:11px/1.4 ui-monospace,monospace;
+      color:color-mix(in srgb,currentColor 70%,transparent);word-break:break-word}
+    .sc-interp.sc-missing{display:inline-block;width:2em;height:1em;overflow:hidden;
+      vertical-align:text-bottom;background:rgba(255,255,255,.3);border:1px solid rgba(0,0,0,.5);
+      border-radius:2px;box-sizing:border-box;color:transparent;
+      user-select:none}
+    .sc-interp.sc-unresolved{font-family:ui-monospace,monospace;font-size:.85em;
+      color:color-mix(in srgb,currentColor 50%,transparent);
+      background:color-mix(in srgb,currentColor 10%,transparent);border-radius:3px;
+      padding:0 3px}
+    .sc-host.sc-has-error{position:relative}
+    .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
+      padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
+      border-radius:4px;white-space:pre-wrap;pointer-events:none}
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+       in sync until dc-runtime regains a build step. */
+    @media print {
+      @page { margin: 0.5cm; }
+      figure, table { break-inside: avoid; }
+      #dc-root, #dc-root > .sc-host { height: auto; }
+      *, *::before, *::after {
+        print-color-adjust: exact; -webkit-print-color-adjust: exact;
+        backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+<style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
+<title data-dc-tpl="1" data-prerender="">Privacy Notice | Nivam Health LLP</title>
+<meta name="description" content="How Nivam Health LLP collects, uses and protects your personal and health information under the Digital Personal Data Protection Act, 2023." data-dc-tpl="2" data-prerender="">
+<link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&amp;display=swap" rel="stylesheet" data-dc-tpl="5" data-prerender="">
+<style data-dc-tpl="6" data-prerender="">
+  body { margin: 0; background: #EFECE2; -webkit-font-smoothing: antialiased; }
+  a { color: #52443B; text-decoration: none; }
+  a:hover { color: #B03A18; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #52443B; outline-offset: 3px; }
+  img { max-width: 100%; }
+  * { box-sizing: border-box; }
+</style>
+<template id="__bundler_thumbnail" data-dc-tpl="7" data-prerender=""></template>
 </head>
 <body>
-<x-dc>
+<div id="dc-prerender"><div class="sc-host" data-sc-name="privacy"><div data-dc-tpl="8" style="font-family: &quot;DM Sans&quot;, sans-serif; color: rgb(82, 68, 59); background: rgb(239, 236, 226);">
+
+  <header data-dc-tpl="9" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px clamp(20px, 4vw, 56px); background: rgb(239, 236, 226); position: sticky; top: 0px; z-index: 20;">
+    <a data-dc-tpl="10" href="index.html"><img data-dc-tpl="11" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-blue.png" style="height: clamp(34px, 7vw, 48px); width: auto; display: block;"></a>
+    <div data-dc-tpl="12" style="display: flex; align-items: center; gap: 20px;">
+      <span data-dc-tpl="13" style="display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;"><a data-dc-tpl="14" href="tel:+918779234975" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 87792 34975</a><span data-dc-tpl="15" aria-hidden="true" style="font-size: 14.5px; color: rgb(110, 96, 85);">/</span><a data-dc-tpl="16" href="tel:+918356070951" style="font-size: 14.5px; color: rgb(110, 96, 85);">+91 83560 70951</a></span>
+      <a data-dc-tpl="17" href="index.html" style="background: rgb(82, 68, 59); color: rgb(239, 236, 226); padding: 12px 22px; border-radius: 100px; font-size: 14.5px; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center;">Back to the site</a>
+    </div>
+  </header>
+
+  <section data-dc-tpl="18" style="max-width: 1560px; margin: 0px auto; padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 56px) 0px;">
+    <div data-dc-tpl="19" style="display: flex; gap: 10px; align-items: center; font-size: 13.5px; color: rgb(110, 96, 85); margin-bottom: 40px;">
+      <a data-dc-tpl="20" href="index.html" style="color: rgb(110, 96, 85);">Home</a><span data-dc-tpl="21">/</span><span data-dc-tpl="22" style="color: rgb(82, 68, 59);">Privacy notice</span>
+    </div>
+    <div data-dc-tpl="23" style="max-width: 46em; padding-bottom: clamp(40px, 5vw, 64px);">
+      <p data-dc-tpl="24" style="font-size: 12.5px; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(110, 96, 85); margin: 0px 0px 30px;">Privacy notice</p>
+      <h1 data-dc-tpl="25" style="font-family: Marcellus, serif; font-size: clamp(30px, 4.6vw, 52px); line-height: 1.1; margin: 0px 0px 26px; color: rgb(62, 51, 44); text-wrap: pretty;">What we do with your information, in plain terms</h1>
+      <p data-dc-tpl="26" style="font-size: clamp(17px, 1.6vw, 19px); line-height: 1.62; margin: 0px 0px 20px; color: rgb(94, 80, 68); text-wrap: pretty;">This notice explains what we collect when you enquire or come in as a patient, why we hold it, who else sees it, how long we keep it, and what you can ask us to do with it. It is written to meet our obligations under the Digital Personal Data Protection Act, 2023.</p>
+      <p data-dc-tpl="27" style="font-size: 15px; line-height: 1.6; margin: 0px; color: rgb(110, 96, 85);">Version 1.0 · Last updated 25 September 2026 · Applies to nivamortho.com and to both our centres</p>
+    </div>
+  </section>
+
+  <div data-dc-tpl="28" style="max-width: 1560px; margin: 0px auto; padding: 0px clamp(20px, 4vw, 56px) clamp(56px, 8vw, 104px); display: flex; flex-wrap: wrap; gap: clamp(38px, 5vw, 72px); align-items: flex-start;">
+
+    <nav data-dc-tpl="29" aria-label="On this page" style="flex: 1 1 240px; background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(24px, 2.4vw, 32px); position: sticky; top: 88px;">
+      <div data-dc-tpl="30" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 16px;">On this page</div>
+      <div data-dc-tpl="31" style="display: flex; flex-direction: column; gap: 12px; font-size: 15.5px;">
+        
+          <a data-dc-tpl="33" href="#who-we-are" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Who we are</span></a>
+        
+          <a data-dc-tpl="33" href="#what-we-collect" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">What we collect</span></a>
+        
+          <a data-dc-tpl="33" href="#health-data" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Your health information is treated as the most sensitive thing we hold</span></a>
+        
+          <a data-dc-tpl="33" href="#why-we-hold-it" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Why we hold it, and on what basis</span></a>
+        
+          <a data-dc-tpl="33" href="#who-sees-it" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Who else sees it</span></a>
+        
+          <a data-dc-tpl="33" href="#whatsapp" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Calls, WhatsApp and messages</span></a>
+        
+          <a data-dc-tpl="33" href="#how-long" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">How long we keep it</span></a>
+        
+          <a data-dc-tpl="33" href="#your-rights" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">What you can ask us to do</span></a>
+        
+          <a data-dc-tpl="33" href="#children" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Children and patients who cannot consent</span></a>
+        
+          <a data-dc-tpl="33" href="#security" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">How we protect it</span></a>
+        
+          <a data-dc-tpl="33" href="#cookies" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Cookies on this website</span></a>
+        
+          <a data-dc-tpl="33" href="#changes" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Changes to this notice</span></a>
+        
+          <a data-dc-tpl="33" href="#contact" style="color: rgb(94, 80, 68); line-height: 1.4;"><span class="sc-interp">Who to contact</span></a>
+        
+      </div>
+    </nav>
+
+    <div data-dc-tpl="34" style="flex: 3 1 min(100%, 560px); min-width: 0px;">
+      
+        <section data-dc-tpl="36" id="who-we-are" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Who we are</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Nivam Health LLP (LLPIN ACP-1965), trading as Nivam Ortho, operates specialist orthopaedic centres at Surya Hospital, Santacruz West and Surya Hospital, Chembur, Mumbai. In the language of the Digital Personal Data Protection Act, 2023, we are the Data Fiduciary for the personal data described here — we decide what is collected and why.</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Where you are treated in a hospital we operate within, that hospital holds its own records of your admission and is responsible for them separately. Our surgeons' clinical records of your care are ours.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="what-we-collect" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">What we collect</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">What we hold depends on how far your contact with us goes. An enquiry generates very little; treatment generates a full clinical record.</span></p>
+          
+          
+            <div data-dc-tpl="41" style="display: flex; flex-direction: column; gap: 13px; margin: 20px 0px 8px;">
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">When you enquire: your name, phone number, email if you give one, the centre you prefer, what you are enquiring about, and anything you write in the message.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">When you send imaging for an opinion: X-rays, MRI and CT images and reports, and any letters from other doctors.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">When you become a patient: your medical history, examination findings, imaging, operation notes, anaesthetic and ward records, prescriptions, physiotherapy notes and follow-up assessments.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">For billing and insurance: your policy details, employer or TPA where relevant, identity and address documents required for a claim, and payment records.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">For international patients: passport and visa details needed for invitation letters and hospital admission.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">When you use this website: standard technical information — IP address, device and browser type, pages visited — collected to keep the site working and secure.</span></p>
+                </div>
+              
+            </div>
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="health-data" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Your health information is treated as the most sensitive thing we hold</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Clinical information, imaging and anything you tell a surgeon in clinic is held under medical confidentiality as well as under data protection law. It is accessible only to the clinical and administrative staff who need it for your care or your claim, and access to our records is logged.</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">We do not use your clinical information for marketing, and we do not sell it. We will not publish your photographs, scans, story or testimonial without asking you separately, in writing, for that specific purpose — and you can refuse or withdraw that without it affecting your treatment in any way.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="why-we-hold-it" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Why we hold it, and on what basis</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">We rely on your consent for enquiries, appointment contact and any marketing, and on the legitimate uses permitted by the Act — and on our obligations as a healthcare provider — for the clinical record itself.</span></p>
+          
+          
+            <div data-dc-tpl="41" style="display: flex; flex-direction: column; gap: 13px; margin: 20px 0px 8px;">
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">To answer your enquiry and arrange your appointment — with your consent, given when you submit a form or ask us to call you.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">To provide medical care, and to keep the clinical record the law requires us to keep.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">In a medical emergency involving a threat to your life or health, where consent cannot practically be obtained.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">To process your insurance claim or bill you, and to keep accounting records required by law.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">To meet reporting obligations to regulators, courts and public health authorities where these apply.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">To audit and improve our results — always in aggregated or de-identified form, never in a way that identifies you publicly.</span></p>
+                </div>
+              
+            </div>
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="who-sees-it" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Who else sees it</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">We share only what is necessary, with parties who are bound to protect it. We do not sell data to anyone, and we do not pass your details to third parties for their own marketing.</span></p>
+          
+          
+            <div data-dc-tpl="41" style="display: flex; flex-direction: column; gap: 13px; margin: 20px 0px 8px;">
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">The hospital where you are admitted, and its theatre, ward, pharmacy and laboratory teams.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Your insurer or TPA, where you ask us to make a cashless claim on your behalf.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Referring and treating doctors — the physician who sent you, and your own doctor or physiotherapist back home, where continuing your care requires it.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Laboratories, imaging centres and implant suppliers involved in your specific treatment.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Our IT, hosting, appointment and communication providers, who process data on our instructions under written agreements. Where such a provider stores data outside India, that transfer is limited to what the Act permits.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Regulators, courts or authorities, where we are legally required to disclose.</span></p>
+                </div>
+              
+            </div>
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="whatsapp" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Calls, WhatsApp and messages</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Most of our contact with patients is by phone and WhatsApp because that is what people prefer. If you contact us on WhatsApp, or ask us to use it, your messages pass through WhatsApp's service and are subject to its own terms and encryption, not ours alone.</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">We keep clinical discussion on WhatsApp to a minimum and put anything that matters into your medical record. Ask us to use email or telephone only and we will.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="how-long" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">How long we keep it</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">We keep records for as long as they are needed for your care and for as long as the law requires, and no longer.</span></p>
+          
+          
+            <div data-dc-tpl="41" style="display: flex; flex-direction: column; gap: 13px; margin: 20px 0px 8px;">
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Enquiries that do not become appointments: 5 years, then deleted.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Medical records of adult patients: 5 years from your last attendance, in line with Indian medical record retention requirements.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Records relating to minors: until 5 years after they reach majority.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Billing, insurance and accounting records: 5 years, as required by tax and company law.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Website technical logs: 5 years.</span></p>
+                </div>
+              
+            </div>
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="your-rights" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">What you can ask us to do</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Under the Digital Personal Data Protection Act, 2023 you have the following rights. Exercising any of them will never affect the care you receive from us.</span></p>
+          
+          
+            <div data-dc-tpl="41" style="display: flex; flex-direction: column; gap: 13px; margin: 20px 0px 8px;">
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Ask for a summary of the personal data we hold about you and who we have shared it with.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Ask us to correct anything inaccurate, complete anything incomplete, or update anything out of date.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Ask us to erase your data, where we are not legally required to keep it — clinical records within their retention period cannot be deleted on request.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Withdraw your consent to being contacted, at any time, as easily as you gave it. Reply STOP to a message, or write to the Grievance Officer below.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Nominate someone to exercise these rights on your behalf if you die or become unable to do so.</span></p>
+                </div>
+              
+                <div data-dc-tpl="43" style="display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: baseline;">
+                  <span data-dc-tpl="44" style="color: rgb(58, 103, 149); font-size: 15px;">—</span>
+                  <p data-dc-tpl="45" style="font-size: 16.5px; line-height: 1.6; margin: 0px; color: rgb(94, 80, 68);"><span class="sc-interp">Complain to us first, and to the Data Protection Board of India if we do not resolve it.</span></p>
+                </div>
+              
+            </div>
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="children" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Children and patients who cannot consent</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">For a patient under eighteen, we take consent from a parent or legal guardian, and we do not use a child's data for any form of advertising or behavioural tracking.</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">For an adult who cannot consent for himself — a patient with a hip fracture and delirium, for instance — we act on the consent of the lawful guardian or the person authorised to decide, and record who that was.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="security" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">How we protect it</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">Records are held in access-controlled systems, with staff accounts limited to what each role needs, encrypted transmission, backups, and physical security for paper and film that has not yet been digitised. Our staff are bound by confidentiality obligations in their contracts.</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">If a breach occurs that affects your data, we will notify the Data Protection Board and affected patients as the Act requires. No system is perfect, and we would rather tell you than manage it quietly.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="cookies" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Cookies on this website</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">This site uses only what is needed to serve pages and to measure, in aggregate, which pages people read. [CONFIRM: any analytics, advertising or chat scripts in use, and whether a consent banner is therefore required.]</span></p>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">You can block cookies in your browser without losing access to anything on the site.</span></p>
+          
+          
+        </section>
+      
+        <section data-dc-tpl="36" id="changes" style="padding: 0px 0px clamp(36px, 4vw, 52px); max-width: 46em;">
+          <h2 data-dc-tpl="37" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);"><span class="sc-interp">Changes to this notice</span></h2>
+          
+            <p data-dc-tpl="39" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 16px; color: rgb(94, 80, 68);"><span class="sc-interp">If we change how we use your data we will update this page and the version number at the top. Where a change materially affects data we hold on the basis of your consent, we will ask you again rather than rely on the update alone.</span></p>
+          
+          
+        </section>
+      
+
+      <section data-dc-tpl="46" id="contact" style="background: rgb(251, 250, 246); border-radius: 6px; padding: clamp(28px, 3vw, 44px); max-width: 46em;">
+        <h2 data-dc-tpl="47" style="font-family: Marcellus, serif; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; margin: 0px 0px 18px; color: rgb(62, 51, 44);">Who to contact</h2>
+        <p data-dc-tpl="48" style="font-size: 16.5px; line-height: 1.68; margin: 0px 0px 24px; color: rgb(94, 80, 68);">For anything about your data — a copy of it, a correction, erasure, or a complaint — write to our Grievance Officer. We will acknowledge within 7 working days and respond substantively within 30 days.</p>
+        <div data-dc-tpl="49" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 24px 40px;">
+          
+            <div data-dc-tpl="51">
+              <div data-dc-tpl="52" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 8px;"><span class="sc-interp">Grievance Officer</span></div>
+              <p data-dc-tpl="53" style="font-size: 16.5px; line-height: 1.55; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Dr. Manan Shah</span></p>
+            </div>
+          
+            <div data-dc-tpl="51">
+              <div data-dc-tpl="52" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 8px;"><span class="sc-interp">Email</span></div>
+              <p data-dc-tpl="53" style="font-size: 16.5px; line-height: 1.55; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">nivamhealth@gmail.com</span></p>
+            </div>
+          
+            <div data-dc-tpl="51">
+              <div data-dc-tpl="52" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 8px;"><span class="sc-interp">Post</span></div>
+              <p data-dc-tpl="53" style="font-size: 16.5px; line-height: 1.55; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">Nivam Health LLP, 2, Plot 122/128, 2 India House, Kemps Corner, Gowalia Tank, Gamdevi Police Station, Mumbai 400026</span></p>
+            </div>
+          
+            <div data-dc-tpl="51">
+              <div data-dc-tpl="52" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 8px;"><span class="sc-interp">Phone</span></div>
+              <p data-dc-tpl="53" style="font-size: 16.5px; line-height: 1.55; margin: 0px; color: rgb(62, 51, 44);"><span class="sc-interp">+91 87792 34975 / +91 83560 70951</span></p>
+            </div>
+          
+        </div>
+        <p data-dc-tpl="54" style="font-size: 15.5px; line-height: 1.6; margin: 26px 0px 0px; color: rgb(94, 80, 68);">If you are not satisfied with our response, you may complain to the Data Protection Board of India.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer data-dc-tpl="55" style="background: rgb(239, 236, 226); padding: clamp(48px, 7vw, 72px) clamp(20px, 4vw, 56px) 44px; border-top: 1px solid rgb(220, 214, 198);">
+    <div data-dc-tpl="56" style="max-width: 1400px; margin: 0px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 48px; padding-bottom: 44px;">
+      <div data-dc-tpl="57">
+        <img data-dc-tpl="58" alt="Nivam Ortho" width="866" height="278" src="assets/nivam-logo-ink.png" style="height: 38px; width: auto; display: block; margin-bottom: 20px;">
+        <p data-dc-tpl="59" style="font-size: 15px; line-height: 1.6; margin: 0px; max-width: 24em; color: rgb(94, 80, 68);">Specialist orthopaedic surgical centres in Mumbai.</p>
+      </div>
+      <div data-dc-tpl="60" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="61" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Treatments</div>
+        <a data-dc-tpl="62" href="knee-replacement.html">Knee arthritis</a>
+        <a data-dc-tpl="63" href="partial-knee-replacement.html">Partial knee replacement</a>
+        <a data-dc-tpl="64" href="hip-replacement.html">Hip arthritis</a>
+        <a data-dc-tpl="65" href="back-pain.html">Back pain</a>
+        <a data-dc-tpl="66" href="sports-injuries.html">Sports injuries</a>
+        <a data-dc-tpl="67" href="fractures-trauma.html">Fractures</a>
+      </div>
+      <div data-dc-tpl="68" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="69" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Nivam</div>
+        <a data-dc-tpl="70" href="index.html#care">Our values</a>
+        <a data-dc-tpl="71" href="our-team.html">Our team</a>
+        <a data-dc-tpl="72" href="index.html#centres">Our centres</a>
+        <a data-dc-tpl="73" href="international.html">International patients</a>
+        <a data-dc-tpl="74" href="research.html">Our research</a>
+      </div>
+      <div data-dc-tpl="75" style="display: flex; flex-direction: column; gap: 11px; font-size: 14.5px;">
+        <div data-dc-tpl="76" style="font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(110, 96, 85); margin-bottom: 6px;">Legal</div>
+        <a data-dc-tpl="77" href="#">Privacy notice</a>
+        <a data-dc-tpl="78" href="#your-rights">Your rights</a>
+        <a data-dc-tpl="79" href="#contact">Grievance Officer</a>
+        <a data-dc-tpl="80" href="terms.html">Terms of use</a>
+      </div>
+    </div>
+    <div data-dc-tpl="81" style="max-width: 1400px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 13.5px; color: rgb(110, 96, 85); border-top: 1px solid rgb(220, 214, 198); padding-top: 24px;">
+      <span data-dc-tpl="82">© 2026 Nivam Health LLP</span>
+      <span data-dc-tpl="83"><a data-dc-tpl="84" href="#" style="color: rgb(110, 96, 85);">Privacy notice</a> · <a data-dc-tpl="85" href="terms.html" style="color: rgb(110, 96, 85);">Terms</a></span>
+    </div>
+  </footer></div></div></div>
+<template id="dc-src"><x-dc>
 <helmet>
 <title>Privacy Notice | Nivam Health LLP</title>
 <meta name="description" content="How Nivam Health LLP collects, uses and protects your personal and health information under the Digital Personal Data Protection Act, 2023.">
@@ -132,7 +593,10 @@
   </footer>
 </div>
 
-</x-dc>
+</x-dc></template>
+<script id="dc-prerender-swap">(function(){var t=document.getElementById('dc-src');if(t){document.body.appendChild(document.importNode(t.content,true));t.remove();}
+var done=false;function swap(){if(done)return;var r=document.getElementById('dc-root');if(r&&r.childElementCount){done=true;var p=document.getElementById('dc-prerender');if(p)p.remove();document.querySelectorAll('[data-prerender]').forEach(function(e){e.remove()});mo.disconnect();}}
+var mo=new MutationObserver(swap);mo.observe(document.documentElement,{childList:true,subtree:true});})();</script>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   state = { wide: true };
