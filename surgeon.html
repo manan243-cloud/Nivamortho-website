@@ -53,7 +53,7 @@
   </style>
 <style data-prerender=""></style>
 <style data-prerender="">html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}</style>
-<title data-dc-tpl="1" data-prerender="">{{ title }}</title>
+<title data-dc-tpl="1" data-prerender="">Dr. Nilen Shah | Orthopaedic Surgeon in Mumbai | Nivam Ortho</title>
 <meta name="description" content="Orthopaedic surgeon at Nivam Ortho, Mumbai." data-dc-tpl="2" data-prerender="">
 <link rel="preconnect" href="https://fonts.googleapis.com" data-dc-tpl="3" data-prerender="">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" data-dc-tpl="4" data-prerender="">
@@ -213,7 +213,7 @@
   </footer></div></div></div>
 <template id="dc-src"><x-dc>
 <helmet>
-<title>{{ title }}</title>
+<title>Our Surgeons | Orthopaedic Surgeons in Mumbai | Nivam Ortho</title>
 <meta name="description" content="Orthopaedic surgeon at Nivam Ortho, Mumbai.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
@@ -534,6 +534,7 @@ class Component extends DCLogic {
     let i = L.findIndex(([n]) => this.slugOf(n) === this.state.slug);
     if (i < 0) i = this.props.surgeon != null ? Math.max(0, L.findIndex(([n]) => n === this.props.surgeon)) : 0;
     const [name, roles, bio] = L[i];
+    if (typeof document !== 'undefined') { const tt = name + ' | Orthopaedic Surgeon in Mumbai | Nivam Ortho'; setTimeout(() => { document.title = tt; }, 0); }
     const treats = [];
     roles.forEach(r => (this.TREATS[r] || []).forEach(([label, href]) => { if (!treats.some(t => t.href === href)) treats.push({ label, href }); }));
     const p = L[(i - 1 + L.length) % L.length][0], nx = L[(i + 1) % L.length][0];
