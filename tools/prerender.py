@@ -49,6 +49,8 @@ def wrap(raw, head_html, body_html):
     if not m:
         raise ValueError('no <x-dc> block')
     out = raw[:m.start()] + '<div id="dc-prerender">' + body_html + '</div>\n<template id="dc-src">' + m.group(0) + '</template>\n' + SWAP_JS + raw[m.end():]
+    # The export writes a bare <html>; declare the page language for search engines and screen readers.
+    out = re.sub(r'<html(?![^>]*\blang=)', '<html lang="en"', out, count=1)
     return out.replace('</head>', head_html + '\n</head>', 1)
 
 
