@@ -1,3 +1,157 @@
 # Plain static site: no build step. Netlify publishes this folder as it is.
 [build]
   publish = "."
+
+# Old surgeon profile links (surgeon.html?s=<slug>) now have a page each: dr-<slug>.
+# Made with tools/surgeon-pages.py; keep in step if a surgeon is added.
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "ankit-marfatia"}
+  to = "/dr-ankit-marfatia"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "ankit-marfatia"}
+  to = "/dr-ankit-marfatia"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "bipin-khedkar"}
+  to = "/dr-bipin-khedkar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "bipin-khedkar"}
+  to = "/dr-bipin-khedkar"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "manan-shah"}
+  to = "/dr-manan-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "manan-shah"}
+  to = "/dr-manan-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "nilen-shah"}
+  to = "/dr-nilen-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "nilen-shah"}
+  to = "/dr-nilen-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "prasad-bhagunde"}
+  to = "/dr-prasad-bhagunde"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "prasad-bhagunde"}
+  to = "/dr-prasad-bhagunde"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "rakesh-dhake"}
+  to = "/dr-rakesh-dhake"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "rakesh-dhake"}
+  to = "/dr-rakesh-dhake"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "sameer-desai"}
+  to = "/dr-sameer-desai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "sameer-desai"}
+  to = "/dr-sameer-desai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "siddharth-shah"}
+  to = "/dr-siddharth-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "siddharth-shah"}
+  to = "/dr-siddharth-shah"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "vinod-vaishnav"}
+  to = "/dr-vinod-vaishnav"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "vinod-vaishnav"}
+  to = "/dr-vinod-vaishnav"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  query = {s = "y-s-grewal"}
+  to = "/dr-y-s-grewal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  query = {s = "y-s-grewal"}
+  to = "/dr-y-s-grewal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon.html"
+  to = "/our-team"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/surgeon"
+  to = "/our-team"
+  status = 301
+  force = true

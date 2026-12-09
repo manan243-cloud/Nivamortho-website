@@ -37,9 +37,10 @@ These are fine to make here: the template is ordinary HTML with inline styles, `
 - Before pushing, render the page in headless Chrome and look at a screenshot at desktop (1440px) and phone (390px) widths.
 
 ## Keep the design project in step
-The pages were exported from the Claude Design project **"Brand website starter"** (its `site/` folder; source pages are `Nivam *.dc.html`, Homepage B → `index.html`). When you change a page here, make the same edit to its `.dc.html` there, so a future re-export doesn't undo it. A re-export replaces the pages here; then run `tools/prerender.py` on all of them.
+The pages were exported from the Claude Design project **"Brand website starter"** (its `site/` folder; source pages are `Nivam *.dc.html`, Homepage B → `index.html`). When you change a page here, make the same edit to its `.dc.html` there, so a future re-export doesn't undo it. A re-export replaces the pages here; then run `tools/surgeon-pages.py`, then `tools/prerender.py` on all of them.
 
 ## Other notes
 - Forms post to Formspree (`nivam-forms.js`); there is no file upload.
-- `surgeon.html?s=<slug>` serves all ten surgeon profiles from one page.
+- Surgeon profiles: `surgeon.html` is the single source (the design's "Nivam Surgeon" page). `python3 tools/surgeon-pages.py` builds one page per surgeon from it (`dr-<slug>.html`, served as `/dr-<slug>`, with its own title, description, canonical URL, link preview and `share-dr-<slug>.jpg`), and points the surgeon links on other pages at them. Run it after editing `surgeon.html` or after a re-export, then `tools/prerender.py`. Never edit `dr-*.html` by hand. Old `surgeon.html?s=<slug>` links redirect in `netlify.toml`; add a redirect and a sitemap entry if a surgeon is added.
+- SEO files: `robots.txt` and `sitemap.xml` (add new public pages to it). Each page's `<helmet>` carries its canonical URL and link-preview tags; keep them when copying a page.
 - Old versions: every deploy is kept in Netlify and every change in git history.
